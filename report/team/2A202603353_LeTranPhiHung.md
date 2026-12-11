@@ -13,7 +13,7 @@
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | | | |
 | Lô của tôi ở vòng 1 | | | |
-| Lô của tôi ở vòng 2 | Đã gửi PR #1 với 8 dòng lỗi/quan sát từ 6 lượt mở lo3–lo4. | Theo nhật ký PR: lo3 có box thừa và Pedestrian ngược hướng; lo4 có box thừa, một Car không thấy lỗi và box pp_id823 sai hướng/class/độ bao. | PR chưa merge; cần xuất bản đã Save trên máy P2 và P4 xác minh. Chưa kết luận L-SIZE cả class Car từ các box này. |
+| Lô của tôi ở vòng 2 | Nhật ký PR #1 với 8 dòng lỗi/quan sát từ 6 lượt mở lo3–lo4 đã được gộp vào main. | Theo nhật ký PR: lo3 có box thừa và Pedestrian ngược hướng; lo4 có box thừa, một Car không thấy lỗi và box pp_id823 sai hướng/class/độ bao. | Cần xuất bản đã Save trên máy P2 và P4 xác minh. Chưa kết luận L-SIZE cả class Car từ các box này. |
 | Lô của tôi ở vòng 3 | lo1: sửa Car pp_id565 và xóa box pp_id171 trên dải cỏ. lo2: chỉnh nhẹ Car18208; Cyclist18186 chưa rõ. | s03f21/p23 (pp_id565) lệch vị trí điểm mây; s01f29/p5 (pp_id171) nằm ở cỏ chia hai làn; s05f28/p25 (18208) hơi lệch; s05f28/p3 (18186) điểm mây không rõ nên em không gán/sửa. Đã Save Job89 và Job90. | Xuất bản sau Save để đo các sửa mới; giữ Cyclist chưa xác định, không đánh OK. Không coi xem box khác là đã xác nhận riêng sáu box P2 sửa hoặc tự xác nhận sửa mới của mình. |
 | Một cảnh báo của script mà tôi cho là nhầm | | | |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
