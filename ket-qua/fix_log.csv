@@ -1,0 +1,3 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,box,Car,manual_edit,pp_id=393,"P2 sửa đuôi thừa/đầu thiếu/chiều rộng thiếu tại s03f21/p15; đã xác nhận Save Job89. Số đo trước/sau và người xác minh khác còn chờ.",1,,,
+lo1,selected_boxes,Cyclist,delete,pp_id=676;753,"P2 xác nhận box cây/box ma và đã xóa tại s05f39/p23 và s01f59/p24; xác nhận Save Job89. Chờ xuất bản sau Save và xác minh khác người.",2,,,
