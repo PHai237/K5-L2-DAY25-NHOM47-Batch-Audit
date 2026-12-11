@@ -1791,7 +1791,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ],
       "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
       "input_version": {
@@ -4352,7 +4352,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ],
       "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
       "input_version": {
@@ -6154,7 +6154,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ],
       "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
       "input_version": {
@@ -8341,7 +8341,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ],
       "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
       "input_version": {
@@ -8781,7 +8781,7 @@
         "status": "saved_human_export_pending_independent_qc"
       },
       "limitations": [
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ]
     },
     "rule": "batch_rule_size"
@@ -10577,7 +10577,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ],
       "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
       "input_version": {
@@ -10922,7 +10922,7 @@
         "status": "saved_human_export_pending_independent_qc"
       },
       "limitations": [
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ]
     },
     "rule": "batch_rule_size"
@@ -12720,7 +12720,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ],
       "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
       "input_version": {
@@ -13065,7 +13065,7 @@
         "status": "saved_human_export_pending_independent_qc"
       },
       "limitations": [
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lo6 actual opening/reopening log has not been received; do not infer six openings from six deletions."
+        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
       ]
     },
     "rule": "batch_rule_size"
