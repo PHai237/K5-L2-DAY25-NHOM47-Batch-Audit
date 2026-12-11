@@ -1,0 +1,8 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,box,Car,manual_edit,pp_id=393,"P2 sửa đuôi thừa/đầu thiếu/chiều rộng thiếu tại s03f21/p15; đã xác nhận Save Job89. Số đo trước/sau và người xác minh khác còn chờ.",1,,,
+lo1,selected_boxes,Cyclist,delete,pp_id=676;753,"P2 xác nhận box cây/box ma và đã xóa tại s05f39/p23 và s01f59/p24; xác nhận Save Job89. Chờ xuất bản sau Save và xác minh khác người.",2,,,
+lo2,box,Car,manual_edit,ServerID=18187,"P2 sửa chiều rộng chưa bao hết gương tại s05f28/p4; đã xác nhận Save Job90. Số đo trước/sau và người xác minh khác còn chờ.",1,,,
+lo2,selected_boxes,Cyclist,manual_adjust,ServerID=18102;18155,"P2 căn theo guideline tại s01f44/p6 và s03f33/p6 do điểm mây không rõ; đã xác nhận Save Job90. Chưa rõ trường hình học đã đổi; chưa coi là sửa đúng hoặc đã xác minh.",2,,,
+lo1,box,Car,manual_edit,pp_id=565,"P3 vòng 3 sửa box lệch vị trí điểm mây tại s03f21/p23; xác nhận Save Job89. Chưa có số đo trước/sau và xác minh khác người cho sửa mới.",1,,,
+lo1,box,Car,delete,pp_id=171,"P3 vòng 3 xác nhận box tại dải cỏ chia hai làn ở s01f29/p5 là box sai; đã xóa và Save Job89. Chờ xuất và xác minh khác người.",1,,,
+lo2,box,Car,manual_adjust,ServerID=18208,"P3 vòng 3 chỉnh nhẹ box hơi lệch điểm mây tại s05f28/p25; xác nhận Save Job90. Chưa có số đo trước/sau và xác minh khác người cho sửa mới.",1,,,

@@ -1,0 +1,29 @@
+# Báo cáo cá nhân · Day 25 · P2
+
+- MSSV: 2A202603332
+- Nhóm: NHOM47
+- Phần việc thực tế: setup máy P2 giữ task lo3–lo4; vòng 2 dùng máy P1 xử lý sáu box được giao ở lo1–lo2: sửa một Car và xóa hai box ở lo1; sửa một Car và căn hai Cyclist ở lo2. Đã xác nhận Save Job89 và Job90.
+- Trạng thái: đã ghi từ lời em báo sau quan sát; sáu box ban đầu của vòng 2 đã được xử lý. Hai Cyclist lo2 còn không chắc chắn vì điểm mây không rõ. Chưa xuất bản sau Save hoặc có xác minh khác người; vòng 3 và exit ticket chưa hoàn tất. Sáu box được ghi nhận không mặc nhiên là tổng mọi lượt mở của cả nhóm.
+
+# Phiếu cá nhân · Day 25
+
+Điền trong lúc làm, trước khi Coach công bố đáp án ở T7: một dòng cho T1 và cho lô bạn phụ trách ở mỗi vòng T4. Sau T7, tự đối chiếu rồi viết câu cuối.
+
+| Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
+| --- | --- | --- | --- |
+| T1 · Frame đo mốc đối chiếu | | | |
+| Lô của tôi ở vòng 1 | | | |
+| Lô của tôi ở vòng 2 | lo1: sửa một Car và xóa hai box cây bị nhận thành Cyclist. lo2: sửa chiều rộng một Car và căn hai Cyclist theo guideline; hai Cyclist còn khó xác nhận. | lo1: s03f21/p15 (pp_id393) lệch, đuôi thừa, đầu và chiều rộng thiếu; s05f39/p23 (pp_id676), s01f59/p24 (pp_id753) là box trên cây. lo2: s05f28/p4 (ServerID18187) thiếu rộng/chưa bao gương; s01f44/p6 (18102), s03f33/p6 (18155) điểm mây không rõ nên em căn theo guideline. Đã Save Job89 và Job90. | Xuất bản sau Save để đo trước/sau; nhờ P3 xác minh bản cuối trên box khác ở vòng 3. Không dùng việc căn theo guideline khi mây không rõ để tự kết luận box đúng hoặc cả lô sai kích thước. |
+| Lô của tôi ở vòng 3 | | | |
+| Một cảnh báo của script mà tôi cho là nhầm | | | |
+| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
+
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+
+## Exit ticket
+
+Trả lời ba câu ở cuối báo cáo `report/team/<MSSV>_<HoTen>.md`. Báo cáo nằm trong `submit-d25` của nhóm và dùng cùng hạn nộp URL fork trên LMS.
+
+1. Lỗi cả lô của lô khác lỗi một box thế nào? Nêu một mã `L-*` và một số đo đủ để người khác xác minh kết luận của bạn.
+2. Sau một phép sửa, bằng chứng nào cho bạn giữ hay hoàn tác? Nêu một chỉ số trước và sau sửa, và cách xác minh trên box khác.
+3. Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?
