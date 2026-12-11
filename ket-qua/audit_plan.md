@@ -91,3 +91,5 @@ Phân công P1–P4 và xoay vòng theo TEAM. Lead đã xác nhận Level L2, va
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
 Chưa khóa hoặc push. Sau push giữ nguyên nội dung gốc; thêm `thay đổi <hh:mm>: <nội dung> vì <lý do>` vào mục này khi cần điều chỉnh.
+
+- thay đổi 16:46 (11/12/2026, GMT+7): ghi nhận đã push bản kế hoạch gốc ở commit `90acd154c7f774813fe79665e60a1d7860ab3cef` lên origin/main theo phê duyệt Lead; đã xác minh remote và nội dung trên GitHub. Push sau hạn 15:00, chưa có xác nhận Coach chấp nhận nộp muộn. Không đổi giả thuyết, ngưỡng, seed, counts/frame hoặc phân bổ 40 lượt; số lượt thực tế toàn nhóm vẫn chưa được xác nhận riêng.

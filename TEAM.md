@@ -61,11 +61,11 @@ Lead đã xác nhận chia máy dưới đây. Task ở nguyên máy, người �
 
 | Máy | Task gốc được giữ | Dữ liệu local | Task ID / Job ID |
 | --- | --- | --- | --- |
-| P1 | lo1, lo2 | Đủ lo1–lo6 để tổng hợp | Chưa tạo |
+| P1 | lo1, lo2 | Đủ lo1–lo6 để tổng hợp | lo1: Task 100 / Job 89; lo2: Task 101 / Job 90 |
 | P2 | lo3, lo4 | lo3, lo4 | Chưa ghi nhận ID |
 | P3 | lo5 | lo5 | Chưa ghi nhận ID |
 | P4 | lo6 | lo6 | Chưa ghi nhận ID |
 
-Trên máy P1, lệnh tạo task phải có `--lot 1 --lot 2`; không bỏ tùy chọn `--lot`. Chưa tạo task nào trong giai đoạn chuẩn bị này.
+Trên máy P1, lệnh tạo task phải có `--lot 1 --lot 2`; không bỏ tùy chọn `--lot`. Đã tạo hai task `D25-NHOM47-lo1` và `D25-NHOM47-lo2` ngày 11/12/2026; xác minh lúc 16:49 GMT+7: mỗi task 6 frame, lo1 có 220 box và lo2 có 145 box, counts theo class và danh sách frame khớp nguồn. Đây là xác minh nạp task, chưa phải quan sát hoặc kết quả audit/QC. Không tạo task lo3–lo6 trên máy P1.
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
