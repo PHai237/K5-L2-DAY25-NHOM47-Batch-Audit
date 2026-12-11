@@ -1,12 +1,16 @@
 # Pre-label có tiết kiệm công không · Nhóm NHOM47
 
-Trạng thái: Lead đã xác nhận xử lý 10 box và **Save** trên Job 91; đã xuất bản sau sửa bằng công cụ chính thức và chạy đủ ba phép so. Các nhận xét cá nhân về 3 box tin/không tin và ví dụ script bắt đúng/bỏ sót còn chờ người học bổ sung, không tự điền từ số liệu.
+Trạng thái: Lead đã xác nhận xử lý 10 box và **Save** trên Job 91; đã xuất bản sau sửa bằng công cụ chính thức và chạy đủ ba phép so. Lead đã bổ sung nhận xét tin 9 xe gần, ít tin box xa `pp_id=7` và lý do chủ động xóa box. Chưa đủ định danh cho 3 box không tin hoặc ví dụ `checks.py` bắt đúng/bỏ sót.
 
 Frame Day 24 đã đo: **s05f05** · pre-label: `local/t1_pp.json` / `local/t1_pre.csv` · CSV tham chiếu: `local/day24_v1.csv` · bản sau khi người học sửa: `local/t1_final.csv`. Bản xuất sau Save có 15 cuboid, SHA256 `8842e8e4e9f91106ad6a6a8e01f983227118b3d93a3ff757ee2c7616d040fca1`.
 
 Task T1 riêng: **102**, Job **91**, tên `D25-NHOM47-T1-s05f05`; ban đầu nạp 30 cuboid cho đúng một frame. Không dùng hoặc ghi đè task Day 24 hay task của sáu lô. Ngoài xử lý nhóm pp_id 0–9 theo yêu cầu T1, người học xác nhận đã chủ động xóa box sai. Bản sau Save phản ánh cả các thao tác xóa này, không chỉ riêng nhóm 10 box ban đầu.
 
 Ghi nhận từ người học: nhiều box được chỉnh vì chưa bao phần gương; `pp_id=7` giữ vì quá xa, điểm mây không rõ. Đã đối chiếu thấy ID 7 còn trong bản cuối và không đổi hình học/class. Giữ nguyên vì chưa nhìn rõ không đồng nghĩa đã xác nhận box đúng hoặc tin model. Guideline Day 14 yêu cầu bao phần chìa ra như gương/thùng nhưng không bao dư; lý do quan sát từng box do người học cung cấp, không thay bằng suy đoán từ script.
+
+Phạm vi nhận xét tin cậy là 10 box đầu `pp_id=0–9`: người học thấy 9 xe gần xung quanh nhận diện rõ, chỉ box thứ tám (`pp_id=7`) ở xa nên ít tin. Đây là nhận xét về khả năng nhận diện vật thể trong mẫu đã xem, không phải độ chính xác 90% hay xác nhận kích thước của 9 box đều đúng. Các box gần vẫn cần chỉnh phần gương như đã ghi.
+
+Với các box đã xóa ngoài mẫu 10 box, người học mô tả có box nằm ở vị trí trên cây/giữa đường nên cho là đáng xóa; chưa xác định được ID cụ thể từ mô tả. Người học ước lượng box ở xa hơn 50 m và cảm thấy điểm mây rất khó nhìn từ khoảng 30 m. Các mốc này là ước lượng khi quan sát, chưa đo xác nhận; không dùng riêng khoảng cách xa hoặc ít điểm để kết luận không có vật thật, cũng không coi 30 m là giới hạn cố định của dữ liệu.
 
 Các ID nguồn 12–19, 21–25, 27–28 không còn trong bản xuất (15 ID, ngoài nhóm 0–9). Công cụ import có thể để trống thuộc tính ID số 0; bản xuất hiện có một hộp dùng định danh dự phòng `CVAT-18218`. Không dùng riêng việc thiếu chuỗi pp_id=0 để suy thành một lần xóa thêm; số xóa/thêm trong bảng do phép ghép box chính thức tính. Không sửa hoặc khôi phục annotation thay người học.
 
@@ -30,16 +34,24 @@ Các cột giữ/sửa/xóa/thêm là kết quả ghép IoU BEV ≥0,5, áp ngư
 
 Đã chạy `checks.py` Day 24 trên `local/t1_pre.csv` với dữ liệu VF, xuất `local/t1_flags.csv`: 15 dòng cờ trên 30 box được đánh giá. Số dòng cờ không phải số box sai duy nhất hoặc lỗi thật đã xác nhận. Một lỗi script bắt đúng và một lỗi bỏ sót: **chờ người học quan sát**, chưa tự điền.
 
+Nhận xét “script bắt gần đúng” của người học ở đây nói về kết quả nhận diện/pre-label: 9 xe gần rõ và một xe xa khó kiểm. Chưa có đối chiếu ID box với mã cờ để dùng nhận xét này làm ví dụ `checks.py` bắt đúng hoặc bỏ sót.
+
 ## 3 box tôi tin
 
 | Frame | box_id | Class | pp_score | Vì sao tin |
 |---|---|---|---|---|
-| | | | | |
+| s05f05 | pp_id=1 | Car | 0.9539 | Xe gần xung quanh, em nhìn rõ và tin nhận diện được xe; vẫn phải kiểm phần gương. |
+| s05f05 | pp_id=2 | Car | 0.9400 | Xe gần xung quanh, em nhìn rõ và tin nhận diện được xe; vẫn phải kiểm phần gương. |
+| s05f05 | pp_id=3 | Car | 0.9296 | Xe gần xung quanh, em nhìn rõ và tin nhận diện được xe; vẫn phải kiểm phần gương. |
+
+Ba ID trên được chọn làm ví dụ từ nhóm 9 xe gần mà người học đã xác nhận tin nhận diện trong `pp_id=0–9`, trừ `pp_id=7`. `pp_score` lấy từ đầu ra model, không phải mức tin cậy do người học chấm.
 
 ## 3 box tôi không tin
 
 | Frame | box_id | Class | pp_score | Vì sao không tin |
 |---|---|---|---|---|
-| | | | | |
+| s05f05 | pp_id=7 | Car | 0.8725 | Xe ở xa, em không nhìn rõ điểm mây nên độ tin cậy thấp; em giữ nguyên vì chưa đủ căn cứ sửa hoặc xóa. |
+| s05f05 | Chưa xác định ID box đã xóa | Chưa xác định | Chưa đối chiếu | Em thấy box ở vị trí trên cây/giữa đường nên chủ động xóa; cần xác định lại ID, chưa xác nhận khoảng cách hơn 50 m. |
+| | Chưa có ví dụ thứ ba | | | Không tự thêm box sai để đủ bảng. |
 
-Tôi tin model ở <class / khoảng cách / tình huống> vì <bằng chứng>.
+Em tin model hơn khi nhận diện xe gần xung quanh vì em nhìn rõ 9 xe trong 10 box đầu. Với xe xa như `pp_id=7`, điểm mây khó nhìn nên em ít tin và giữ trạng thái chưa chắc chắn. Nhận diện đúng xe vẫn cần kiểm tra độ ôm của box, nhất là phần gương.
