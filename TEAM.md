@@ -57,14 +57,14 @@ Giữ nguyên MSSV thật trong bảng và tên báo cáo cá nhân. **Lỗi tư
 
 ## Máy giữ task gốc
 
-Lead đã xác nhận chia máy dưới đây. Task ở nguyên máy, người đổi chỗ theo bảng xoay vòng **nhóm 4 người** chính thức phía trên; các bảng nhóm 3 và 5 chỉ giữ làm tham chiếu. P2 và P3 đã gửi biên nhận setup qua Lead; chưa kiểm độc lập trực tiếp các máy đó. Đã nhận biên nhận bản Save lo6 từ máy P4; Task ID và nhật ký lượt mở lo6 chưa cung cấp.
+Lead đã xác nhận chia máy dưới đây. Task ở nguyên máy, người đổi chỗ theo bảng xoay vòng **nhóm 4 người** chính thức phía trên; các bảng nhóm 3 và 5 chỉ giữ làm tham chiếu. P2 và P3 đã gửi biên nhận setup qua Lead; chưa kiểm độc lập trực tiếp các máy đó. Đã nhận biên nhận bản Save lo6 và nội dung ba bản nháp từ máy P4; tổng lượt mở thực tế vẫn chưa điền.
 
 | Máy | Task gốc được giữ | Dữ liệu local | Task ID / Job ID |
 | --- | --- | --- | --- |
 | P1 | lo1, lo2 | Đủ lo1–lo6 để tổng hợp | lo1: Task 100 / Job 89; lo2: Task 101 / Job 90 |
 | P2 | lo3, lo4 | Có đủ lo1–lo6 local theo biên nhận; chỉ giữ task lo3–lo4 | lo3: Task 5 / Job 5; lo4: Task 6 / Job 6 |
 | P3 | lo5 | lo5 | Task 44 / Job 44 (theo biên nhận máy P3) |
-| P4 | lo6 | lo6 | Job 27; Task ID chưa cung cấp (theo biên nhận máy P4) |
+| P4 | lo6 | lo6 | Task 26 / Job 27 (theo biên nhận máy P4) |
 
 Trên máy P1, lệnh tạo task phải có `--lot 1 --lot 2`; không bỏ tùy chọn `--lot`. Đã tạo hai task `D25-NHOM47-lo1` và `D25-NHOM47-lo2` ngày 11/12/2026; xác minh lúc 16:49 GMT+7: mỗi task 6 frame, lo1 có 220 box và lo2 có 145 box, counts theo class và danh sách frame khớp nguồn. Đây là xác minh nạp task, chưa phải quan sát hoặc kết quả audit/QC. Không tạo task lo3–lo6 trên máy P1.
 
@@ -78,4 +78,4 @@ Trên máy P2 (CVAT 2.83.0, cvat-sdk 2.83.0), đã tạo hai task `D25-NHOM47-lo
 
 Cập nhật sau khi nhận file máy P3: P4 đã làm vòng2 lo5, xóa pp_id407/124/885 và báo Save Job44. P1 đã đối chiếu bản nhận179 box với nguồn182: đúng ba box bị xóa, không có thay đổi hình học/class khác ở ngưỡng1e-5. Lead đã làm rõ: mỗi box được xem liên tục một lượt, các thao tác sửa bị tính nhầm thành mở lại trong bản gửi. Lo5 thực tế dùng3/6 lượt; sáu dòng thao tác bổ sung được đính chính opened=N, giữ lịch sử. Còn hai lượt vòng3 cho P1 và một lượt dự phòng chưa dùng. Xác nhận0 lượt phía trên chỉ nói thời điểm trước P4 làm. Tổng lượt hiện ghi nhận lo1–lo5 là27, chưa thay xác nhận lo6 hay tổng toàn nhóm.
 
-Theo biên nhận P4: lo6 đã qua vòng2 P1 và vòng3 P2, đã nhận JSON Save Job27 đủ sáu frame, 186 box (Car125/Cyclist57/Pedestrian4). Đối chiếu nguồn192 xác nhận sáu box bị xóa: pp_id400,780 tại s01f43; 666 tại s01f56; 868 tại s02f34; 476,811 tại s05f41. pp_id400 được xác định bằng JSON cho Car chưa nêu ID trong biên nhận. pp_id811 là p13 trên nguồn gốc, biên nhận ghi p12 ở phiên bản vòng3; dùng frame+pp_id làm khóa. Chưa nhận ba bản nháp mà máy P4 nhắc tới; số lượt mở/mở lại lo6 và Task ID chưa rõ, không tự ghi sáu lượt hay xác nhận ngân sách. Đã tổng hợp bản Save đủ sáu lô; QC độc lập, kết luận T5–T6 vẫn chưa hoàn tất.
+Theo biên nhận P4: lo6 đã qua vòng2 P1 và vòng3 P2, đã nhận JSON Save Job27 đủ sáu frame, 186 box (Car125/Cyclist57/Pedestrian4). Đối chiếu nguồn192 xác nhận sáu box bị xóa: pp_id400,780 tại s01f43; 666 tại s01f56; 868 tại s02f34; 476,811 tại s05f41. pp_id400 được xác định bằng JSON cho Car chưa nêu ID trong biên nhận. pp_id811 là p13 trên nguồn gốc, biên nhận ghi p12 ở phiên bản vòng3; dùng frame+pp_id làm khóa. Đã nhận nội dung ba bản nháp qua chat, Task26/Job27. Các ô tổng lượt P1–P4 vẫn là placeholder; bản nháp có năm sự kiện, chưa có dòng riêng cho pp_id400 và cần chốt người trực tiếp thực hiện. Đã ánh xạ ID vào bản nháp local; chưa tự nhập canonical audit hoặc xác nhận sáu lượt/ngân sách. Các giá trị rechecked trong bản nháp không được dùng xác nhận lại toàn bộ sáu thao tác xóa. Đã tổng hợp bản Save đủ sáu lô; QC độc lập, kết luận T5–T6 vẫn chưa hoàn tất.
