@@ -3,7 +3,7 @@
 - MSSV: 2A202603332
 - Nhóm: NHOM47
 - Phần việc thực tế: setup máy P2 giữ task lo3–lo4; vòng 2 dùng máy P1 xử lý sáu box được giao ở lo1–lo2: sửa một Car và xóa hai box ở lo1; sửa một Car và căn hai Cyclist ở lo2. Đã xác nhận Save Job89 và Job90.
-- Trạng thái: đã ghi từ lời em báo sau quan sát; sáu box ban đầu của vòng 2 đã được xử lý. Hai Cyclist lo2 còn không chắc chắn vì điểm mây không rõ. Chưa xuất bản sau Save hoặc có xác minh khác người; vòng 3 và exit ticket chưa hoàn tất. Sáu box được ghi nhận không mặc nhiên là tổng mọi lượt mở của cả nhóm.
+- Trạng thái: đã ghi từ lời em báo sau quan sát; sáu box ban đầu của vòng 2 đã được xử lý. Hai Cyclist lo2 còn không chắc chắn vì điểm mây không rõ. Đã xuất lo1–lo2 sau Save của P2/P3 và đo các thay đổi; P3 đã xem bốn box khác nhưng còn sửa mới và box chưa rõ. QC, vòng 3 của P2 và exit ticket chưa hoàn tất. Sáu box được ghi nhận không mặc nhiên là tổng mọi lượt mở của cả nhóm.
 
 # Phiếu cá nhân · Day 25
 
