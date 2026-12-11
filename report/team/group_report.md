@@ -1,8 +1,33 @@
+# Báo cáo nhóm · Day 25 · NHOM47 · L2
 
-# Báo cáo nhóm · Day 25
+Phân công và MSSV thật ở [TEAM.md](../../TEAM.md). Nhóm giữ task gốc theo máy: Hải lo1/2; Dương lo3/4; Hùng lo5; Hạ lo6. Các vòng đổi người theo bảng nhóm4, không chuyển task hoặc mở cả sáu task trên một máy. Máy Hải tổng hợp nhãn số đủ sáu lô.
 
-- Mã nhóm và level
-- Phân công trong [TEAM.md](../../TEAM.md)
-- Bảng 6 batch: chẩn đoán ban đầu, phép sửa giữ lại, kết quả QC, quyết định
-- Dẫn chứng trong [thư mục bài nộp](../../ket-qua/)
-- Kết luận sau phản biện và điều nhóm bỏ sót
+## Kết quả T1–T6
+
+- T1: frame riêng s05f05, Task102/Job91, prelabel30→bảnSave15; công quy ước6,5, vẽ từ đầu15, tiết kiệm khoảng56,7%. Không phải thời gian đo thực tế hoặc độ chính xác. Tham chiếu Day24v1 riêng có provenance; câu checks.py bắt đúng/bỏ sót vẫn cần quan sát có ID, không tự điền.
+- T2: kế hoạch đã push nhưng muộn mốc15:00 (ghi nhận16:46 ngày11/12/2026). Coach cho tiếp tục và AI hỗ trợ T3 đã được xác nhận; không thay thời điểm Git để thành đúng hạn.
+- T3: H1ground có dấu/tuyệt đối, H2hai nhánh cảnh báo, H3tâm chỉ thăm dò, H4hướng; seed/mẫu/ngưỡng theo audit_plan. Code và rule được kiểm bằng7 test plan +5 test tools. E4/E5/E8 không ghi0 khi chưa kiểm.
+- T4:35/40 lượt, đủ sáu bản xuất cuối; nguồn1092→Save1073box (19xóaE6), còn các sửa lẻ hướng/vị trí/class/kích thước. Không có sửa tham số cả lô từ suy đoán. Nhiều dòng mã lỗi/đổi thao tác không mặc nhiên là thêm lượt mở.
+- T5: báo cáo class×khoảng cách×lô và3ticketE6/E1/E4; hai điểm yếu Day24 là occlusion vật che tĩnh và phân lớp xe nhỏ. Không có mAP/Gold hoặc công sửa so với đáp án.
+- T6: seedNHOM47;60/60boxOK, mỗi lô>=8; hash mẫu khớp đúng sáu bản Save. Quyết định đề xuất giữHoldlo4/lo6 vì mâu thuẫn cảnh báo số/QC chưa được giải thích đúng giả thuyết; các lô khác Release.
+
+| Lô | Box nguồn→Save | Lượt T4 | QC OK/mẫu | Quyết định | Cảnh báo cần lưu ý |
+|---|---:|---:|---:|---|---|
+| lo1 | 220→217 | 5 | 10/10 | Release | QC10/10 OK; các cảnh báo L-Z còn lại không đạt đầy đủ điều kiện số, chưa có xác nhận lỗi cả lô. Giữ các sửa lẻ đã Save. |
+| lo2 | 145→145 | 5 | 8/8 | Release | QC8/8 OK; cảnh báo L-Z còn ở Bus chỉ có2 mẫu ground, không có đối chứng đủ điều kiện. Không kết luận lỗi hệ thống; hai Cyclist từng được căn khi mây khó rõ vẫn là giới hạn cần lưu ý. |
+| lo3 | 183→180 | 7 | 11/11 | Release | QC11/11 OK; các xóa/sửa lẻ đã xuất, cảnh báo L-Z Pedestrian chỉ còn6 mẫu ground, không đủ kết luận cả lô. |
+| lo4 | 170→168 | 7 | 11/11 | Hold | QC11/11 OK nhưng Car vẫn có133/133 ngoài khoảng vật lý H2, trung vị cạnh3,5398/1,4863/1,2741m; chưa có mẫu xác nhận đúng class/kiểu lỗi theo2/3. Hai vòng sửa lỗi lẻ không giải quyết được mâu thuẫn này. Giữ Hold vì thiếu xác minh, không khẳng định nguyên nhân thật. |
+| lo5 | 182→177 | 5 | 10/10 | Release | QC10/10 OK; đã xóa5 E6. Cảnh báo L-Z/L-SIZE Pedestrian chỉ có8 mẫu, chưa đủ điều kiện số/đối chứng. Hai Car vòng3 không dùng để bác bỏ L-Z Pedestrian. |
+| lo6 | 192→186 | 6 | 10/10 | Hold | QC10/10 OK nhưng ground lệch có dấu Car khoảng+0,526m (n114), Cyclist+0,548m (n54), chênh đối chứng khoảng0,448/0,454m; đạt điều kiện số H1 nhưng lượt soi báo E6, chưa xác nhận đúng giả thuyết độ cao. Hết6/6 lượt T4; giữ Hold vì chưa giải thích mâu thuẫn bằng chứng. |
+
+## Giới hạn và phần cần người học hoàn tất
+
+Không tìm đáp án hoặc lỗi Coach cài vào lô. Các cờ thăm dò không phải nhãn lỗi; 60boxQCOK không chứng minh toàn bộ dữ liệu đúng hoặc mọi phép sửa được recheck độc lập. Quyết định ở decision/diagnosis đã được Lead duyệt; không tự tạo thời gian hay bằng chứng quan sát camera cho từng box.
+
+T7–T8: chưa nhận nội dung phản biện/đáp án, chưa có kết luận sau công bố. Slide4 giữ mục chưa nhận thông tin; không viết điều bỏ sót giả hoặc tự tạo verdict_revised.json. Mỗi người cần duyệt phiếu cá nhân và trả lời bằng hiểu biết của mình, nhất là nhận xét đổi quyết định. T1 ví dụ checks.py bắt đúng/bỏ sót vẫn chưa đủ thông tin.
+
+Checker MSSV chỉ nhận chữ số trong khi nhóm có MSSV2A...: giữ đúng MSSV, không sửa checker Student để lách. Cần báo Coach bằng lỗi thực tế. Chưa tạo lock-d25/submit-d25, chưa nộp URL LMS thay thành viên. Hồ sơ Git hoàn thành không đồng nghĩa đã nộp LMS hoặc đúng hạn lớp.
+
+## Bằng chứng
+
+[Kế hoạch](../../ket-qua/audit_plan.md), [T1](../../ket-qua/prelabel_report.md), [báo cáo script](../../ket-qua/batch_report_sau_sua.json), [audit](../../ket-qua/audit_log.csv), [fix](../../ket-qua/fix_log.csv), [QC](../../ket-qua/qc.csv), [quyết định](../../ket-qua/decision.md), [T5](../../ket-qua/model_defect_report.md), [ticket](../../ket-qua/tickets/).

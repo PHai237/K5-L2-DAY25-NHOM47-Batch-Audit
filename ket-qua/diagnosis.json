@@ -1,0 +1,109 @@
+{
+  "group": "NHOM47",
+  "status": "initial_decisions_approved_by_lead_before_lock",
+  "qc_seed": "NHOM47",
+  "lots": {
+    "lo1": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "diagnosis_status": "no_lot_wide_error_confirmed",
+      "fix": {
+        "method": "human_manual_cvat",
+        "action_rows": 4,
+        "deleted_boxes": 3,
+        "reference": "fix_log.csv; no fabricated lot-wide correction parameter"
+      },
+      "evidence": "QC10/10 OK; các cảnh báo L-Z còn lại không đạt đầy đủ điều kiện số, chưa có xác nhận lỗi cả lô. Giữ các sửa lẻ đã Save. Xem batch_report_sau_sua.json, audit_log.csv, fix_log.csv và qc.csv. flag/type ở hai lô Hold biểu diễn giả thuyết còn mở, không phải lỗi hệ thống đã được xác nhận; L-NONE ở lô Release không phải bằng chứng không có lỗi.",
+      "verdict": "Release",
+      "root_cause": null,
+      "opened": 5,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "diagnosis_status": "no_lot_wide_error_confirmed",
+      "fix": {
+        "method": "human_manual_cvat",
+        "action_rows": 3,
+        "deleted_boxes": 0,
+        "reference": "fix_log.csv; no fabricated lot-wide correction parameter"
+      },
+      "evidence": "QC8/8 OK; cảnh báo L-Z còn ở Bus chỉ có2 mẫu ground, không có đối chứng đủ điều kiện. Không kết luận lỗi hệ thống; hai Cyclist từng được căn khi mây khó rõ vẫn là giới hạn cần lưu ý. Xem batch_report_sau_sua.json, audit_log.csv, fix_log.csv và qc.csv. flag/type ở hai lô Hold biểu diễn giả thuyết còn mở, không phải lỗi hệ thống đã được xác nhận; L-NONE ở lô Release không phải bằng chứng không có lỗi.",
+      "verdict": "Release",
+      "root_cause": null,
+      "opened": 5,
+      "final_file": "lo2_fixed.json"
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "diagnosis_status": "no_lot_wide_error_confirmed",
+      "fix": {
+        "method": "human_manual_cvat",
+        "action_rows": 5,
+        "deleted_boxes": 3,
+        "reference": "fix_log.csv; no fabricated lot-wide correction parameter"
+      },
+      "evidence": "QC11/11 OK; các xóa/sửa lẻ đã xuất, cảnh báo L-Z Pedestrian chỉ còn6 mẫu ground, không đủ kết luận cả lô. Xem batch_report_sau_sua.json, audit_log.csv, fix_log.csv và qc.csv. flag/type ở hai lô Hold biểu diễn giả thuyết còn mở, không phải lỗi hệ thống đã được xác nhận; L-NONE ở lô Release không phải bằng chứng không có lỗi.",
+      "verdict": "Release",
+      "root_cause": null,
+      "opened": 7,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "diagnosis_status": "unresolved_hypothesis",
+      "fix": {
+        "method": "human_manual_cvat",
+        "action_rows": 4,
+        "deleted_boxes": 2,
+        "reference": "fix_log.csv; no fabricated lot-wide correction parameter"
+      },
+      "evidence": "QC11/11 OK nhưng Car vẫn có133/133 ngoài khoảng vật lý H2, trung vị cạnh3,5398/1,4863/1,2741m; chưa có mẫu xác nhận đúng class/kiểu lỗi theo2/3. Hai vòng sửa lỗi lẻ không giải quyết được mâu thuẫn này. Giữ Hold vì thiếu xác minh, không khẳng định nguyên nhân thật. Xem batch_report_sau_sua.json, audit_log.csv, fix_log.csv và qc.csv. flag/type ở hai lô Hold biểu diễn giả thuyết còn mở, không phải lỗi hệ thống đã được xác nhận; L-NONE ở lô Release không phải bằng chứng không có lỗi.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 7,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "diagnosis_status": "no_lot_wide_error_confirmed",
+      "fix": {
+        "method": "human_manual_cvat",
+        "action_rows": 2,
+        "deleted_boxes": 5,
+        "reference": "fix_log.csv; no fabricated lot-wide correction parameter"
+      },
+      "evidence": "QC10/10 OK; đã xóa5 E6. Cảnh báo L-Z/L-SIZE Pedestrian chỉ có8 mẫu, chưa đủ điều kiện số/đối chứng. Hai Car vòng3 không dùng để bác bỏ L-Z Pedestrian. Xem batch_report_sau_sua.json, audit_log.csv, fix_log.csv và qc.csv. flag/type ở hai lô Hold biểu diễn giả thuyết còn mở, không phải lỗi hệ thống đã được xác nhận; L-NONE ở lô Release không phải bằng chứng không có lỗi.",
+      "verdict": "Release",
+      "root_cause": null,
+      "opened": 5,
+      "final_file": "lo5_fixed.json"
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car;Cyclist",
+      "diagnosis_status": "unresolved_hypothesis",
+      "fix": {
+        "method": "human_manual_cvat",
+        "action_rows": 6,
+        "deleted_boxes": 6,
+        "reference": "fix_log.csv; no fabricated lot-wide correction parameter"
+      },
+      "evidence": "QC10/10 OK nhưng ground lệch có dấu Car khoảng+0,526m (n114), Cyclist+0,548m (n54), chênh đối chứng khoảng0,448/0,454m; đạt điều kiện số H1 nhưng lượt soi báo E6, chưa xác nhận đúng giả thuyết độ cao. Hết6/6 lượt T4; giữ Hold vì chưa giải thích mâu thuẫn bằng chứng. Xem batch_report_sau_sua.json, audit_log.csv, fix_log.csv và qc.csv. flag/type ở hai lô Hold biểu diễn giả thuyết còn mở, không phải lỗi hệ thống đã được xác nhận; L-NONE ở lô Release không phải bằng chứng không có lỗi.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

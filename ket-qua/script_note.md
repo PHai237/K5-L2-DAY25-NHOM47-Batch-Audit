@@ -74,3 +74,12 @@ Lệnh đo lại:
 | lo2 | 15 → 13 | 10 → 8 | 1 → 1 |
 
 Tổng cờ giảm 516 → 508 trên bộ đầu vào một phần này. Cờ L-SIZE lo2 không còn vượt ngưỡng sau chỉnh; hai Cyclist P2 căn theo guideline khi điểm mây không rõ vẫn cần xác minh nên không dùng việc cờ biến mất để khẳng định sửa đúng. Hai box cây và box trên dải cỏ bị xóa theo quan sát người học là lỗi lẻ E6, không chứng minh cả class Cyclist/Car bị lỗi độ cao. QC T6 và các lượt xác minh sửa mới chưa được tự điền.
+
+
+## Cập nhật đủ sáu bản Save và QC
+
+Phần “tổng hợp một phần lo1/lo2” phía trên mô tả lần xuất đầu, không còn là bộ đầu vào cuối. batch_report_sau_sua.json hiện đọc đủlo1_fixed…lo6_fixed; tổng1073box trước lọc50m,496 dòng cờ thăm dò (516 ở nguồn). Mỗi mục có input_version và hash. Nhãn không đổi sau khi rút mẫuQC;60/60mẫu đã được người học đánhOK, không dùng số0 của mục chưa triển khai để suy không lỗi.
+
+Ví dụ script bỏ sót/cảnh báo cần dè dặt: H4 không phát cờ L-YAW nhưng P4 báo hai Cyclist993/584 ngược đầu–đuôi. Đây là lỗi box lẻ, không chứng minh ngưỡng L-YAW cả lô sai. E6 rule ít điểm không đồng nghĩa không có vật, và E2 phụ thuộc ground hợp lệ. Lo4 Car và lo6 Car/Cyclist còn đạt điều kiện số H2/H1 nhưng chưa đủ xác minh đúng giả thuyết; quyết địnhHold đã được duyệt. Các cờ khác chưa đủ số/đối chứng không tự gọi là false positive.
+
+Không đo lại ground/geometry bằng quan sát AI; không tìm gold hoặc đáp án. Kiểm thử liên quan đã chạy7test_batch_plan +5test_tools đạt với PYTHONUTF8=1. Full unittest discovery trước đó chưa hoàn chỉnh vì thiếupytest cho test_cvat_io/test_vault; không sửa môi trường/checker để lách.
