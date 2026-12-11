@@ -1,22 +1,22 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p8,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s01f29,p26,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s01f29,p33,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s01f59,p27,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s01f59,p29,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s01f59,p32,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s03f21,p5,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s05f39,p14,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s05f39,p27,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo1,s05f39,p35,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,,,,
-lo2,s01f05,p8,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s01f05,p17,Pedestrian,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s01f05,p22,Car,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s01f44,p13,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s02f22,p3,Cyclist,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s03f33,p3,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s03f33,p12,Cyclist,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
-lo2,s05f28,p26,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,,,,
+lo1,s01f29,p8,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,P1 xác nhận đã xem và cả ba box trong nhóm s01f29 đều đúng; không sửa nhãn.
+lo1,s01f29,p26,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,P1 xác nhận đã xem và cả ba box trong nhóm s01f29 đều đúng; không sửa nhãn.
+lo1,s01f29,p33,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,P1 xác nhận đã xem và cả ba box trong nhóm s01f29 đều đúng; không sửa nhãn.
+lo1,s01f59,p27,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,P1 xác nhận ba box trong nhóm s01f59 đều OK; không báo sửa nhãn.
+lo1,s01f59,p29,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,P1 xác nhận ba box trong nhóm s01f59 đều OK; không báo sửa nhãn.
+lo1,s01f59,p32,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,P1 xác nhận ba box trong nhóm s01f59 đều OK; không báo sửa nhãn.
+lo1,s03f21,p5,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,"P1 xác nhận bốn box 506,734,59,576 trong nhóm được giao đều đúng; không báo sửa nhãn."
+lo1,s05f39,p14,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,"P1 xác nhận bốn box 506,734,59,576 trong nhóm được giao đều đúng; không báo sửa nhãn."
+lo1,s05f39,p27,Car,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,"P1 xác nhận bốn box 506,734,59,576 trong nhóm được giao đều đúng; không báo sửa nhãn."
+lo1,s05f39,p35,Cyclist,9ed60fec4f5bf00efa145085c3229bfef0ba8f7ea4ab5308e3f81607947a987c,P1,OK,,"P1 xác nhận bốn box 506,734,59,576 trong nhóm được giao đều đúng; không báo sửa nhãn."
+lo2,s01f05,p8,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận nhóm ServerID18080,18089,18094,18109 đều OK; không báo sửa nhãn."
+lo2,s01f05,p17,Pedestrian,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận nhóm ServerID18080,18089,18094,18109 đều OK; không báo sửa nhãn."
+lo2,s01f05,p22,Car,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận nhóm ServerID18080,18089,18094,18109 đều OK; không báo sửa nhãn."
+lo2,s01f44,p13,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận nhóm ServerID18080,18089,18094,18109 đều OK; không báo sửa nhãn."
+lo2,s02f22,p3,Cyclist,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận bốn box cuối ServerID18133,18152,18161,18209 đều OK; không báo sửa nhãn."
+lo2,s03f33,p3,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận bốn box cuối ServerID18133,18152,18161,18209 đều OK; không báo sửa nhãn."
+lo2,s03f33,p12,Cyclist,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận bốn box cuối ServerID18133,18152,18161,18209 đều OK; không báo sửa nhãn."
+lo2,s05f28,p26,Truck,26dd0ee0343b658db9dab1e54ba85963bff88fe09a88e1c94819f2a21336f172,P1,OK,,"P1 xác nhận bốn box cuối ServerID18133,18152,18161,18209 đều OK; không báo sửa nhãn."
 lo3,s01f33,p6,Cyclist,1cc689515f5de0b96ed0a96b4aeca9a18e5f1ed379c9f2e1872b16b5d2fda1e2,,,,
 lo3,s01f33,p9,Cyclist,1cc689515f5de0b96ed0a96b4aeca9a18e5f1ed379c9f2e1872b16b5d2fda1e2,,,,
 lo3,s01f33,p12,Car,1cc689515f5de0b96ed0a96b4aeca9a18e5f1ed379c9f2e1872b16b5d2fda1e2,,,,
