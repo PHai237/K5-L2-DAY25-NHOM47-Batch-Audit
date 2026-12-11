@@ -1,7 +1,8 @@
 # TEAM · Day 25
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: NHOM47
+- Lớp: L2 (Lead đã xác nhận cho Day 25)
+- Lead: Hải (P1).
 
 Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọi nhật ký. T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
 
@@ -11,7 +12,14 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| 2A202604047 | Phạm Hải | P1 | Lead, điều phối, phụ trách script |
+| 2A202603332 | Phạm Văn Dương | P2 | Phụ trách hướng dẫn |
+| 2A202603353 | Lê Trần Phi Hùng | P3 | Phụ trách nhật ký và báo cáo lỗi model |
+| 2A202603325 | Nguyễn Nhật Hạ | P4 | Phụ trách QC |
+
+Họ tên và MSSV đối chiếu từ `TEAM.md` của repo Day 23 NHOM47 đã có trên máy. Mã vai theo yêu cầu Lead ở Day 25; Lead đã xác nhận vai chuyên trách và chia máy ngày 11/12/2026. Chỉ dùng P1–P4 trong nhật ký lỗi.
+
+Giữ nguyên MSSV thật trong bảng và tên báo cáo cá nhân. **Lỗi tương thích cần báo Coach:** `labkit/git_gate.py` chỉ nhận MSSV toàn chữ số trong `team_members` và `MEMBER_REPORT`, nên không nhận MSSV thật dạng `2A...` của nhóm. Không rút gọn MSSV hoặc sửa checker Student để vượt checkpoint. Mốc `plan` chỉ soát kế hoạch; chưa coi roster hay hồ sơ `lock`/`submit` đạt vì lỗi này còn chờ hướng dẫn chính thức.
 
 ## Chia vòng
 
@@ -41,10 +49,23 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | Vai trò | Thành viên |
 | --- | --- |
-| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
-| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
+| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | P2 |
+| Phụ trách script: `batch_checks.py`, `fix_lot.py` | P1 |
+| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | P3 |
+| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | P4 |
+| Nhắc giờ, đổi vòng, tên tệp, slide | P1 điều phối; nhóm có 4 người |
+
+## Máy giữ task gốc
+
+Lead đã xác nhận chia máy dưới đây. Task ở nguyên máy, người đổi chỗ theo bảng xoay vòng **nhóm 4 người** chính thức phía trên; các bảng nhóm 3 và 5 chỉ giữ làm tham chiếu. Mức sẵn sàng thực tế của máy P2–P4 chưa được kiểm trong phiên này.
+
+| Máy | Task gốc được giữ | Dữ liệu local | Task ID / Job ID |
+| --- | --- | --- | --- |
+| P1 | lo1, lo2 | Đủ lo1–lo6 để tổng hợp | Chưa tạo |
+| P2 | lo3, lo4 | lo3, lo4 | Chưa ghi nhận ID |
+| P3 | lo5 | lo5 | Chưa ghi nhận ID |
+| P4 | lo6 | lo6 | Chưa ghi nhận ID |
+
+Trên máy P1, lệnh tạo task phải có `--lot 1 --lot 2`; không bỏ tùy chọn `--lot`. Chưa tạo task nào trong giai đoạn chuẩn bị này.
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
