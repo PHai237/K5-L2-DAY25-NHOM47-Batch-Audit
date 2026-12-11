@@ -1,6 +1,6 @@
 # Pre-label có tiết kiệm công không · Nhóm NHOM47
 
-Trạng thái: Lead đã xác nhận xử lý 10 box và **Save** trên Job 91; đã xuất bản sau sửa bằng công cụ chính thức và chạy đủ ba phép so. Lead đã bổ sung nhận xét tin 9 xe gần, ít tin box xa `pp_id=7` và lý do chủ động xóa box. Chưa đủ định danh cho 3 box không tin hoặc ví dụ `checks.py` bắt đúng/bỏ sót.
+Trạng thái: Lead đã xác nhận xử lý 10 box và **Save** trên Job 91; đã xuất bản sau sửa bằng công cụ chính thức và chạy đủ ba phép so. Lead đã bổ sung nhận xét tin 9 xe gần, ít tin box xa `pp_id=7` và xác nhận các ID bị xóa là những box mình chủ động loại. Đã điền 3 ví dụ không tin từ box xa và hai ID bị xóa; ví dụ `checks.py` bắt đúng/bỏ sót còn chờ đối chiếu.
 
 Frame Day 24 đã đo: **s05f05** · pre-label: `local/t1_pp.json` / `local/t1_pre.csv` · CSV tham chiếu: `local/day24_v1.csv` · bản sau khi người học sửa: `local/t1_final.csv`. Bản xuất sau Save có 15 cuboid, SHA256 `8842e8e4e9f91106ad6a6a8e01f983227118b3d93a3ff757ee2c7616d040fca1`.
 
@@ -13,6 +13,8 @@ Phạm vi nhận xét tin cậy là 10 box đầu `pp_id=0–9`: người học 
 Với các box đã xóa ngoài mẫu 10 box, người học mô tả có box nằm ở vị trí trên cây/giữa đường nên cho là đáng xóa; chưa xác định được ID cụ thể từ mô tả. Người học ước lượng box ở xa hơn 50 m và cảm thấy điểm mây rất khó nhìn từ khoảng 30 m. Các mốc này là ước lượng khi quan sát, chưa đo xác nhận; không dùng riêng khoảng cách xa hoặc ít điểm để kết luận không có vật thật, cũng không coi 30 m là giới hạn cố định của dữ liệu.
 
 Các ID nguồn 12–19, 21–25, 27–28 không còn trong bản xuất (15 ID, ngoài nhóm 0–9). Công cụ import có thể để trống thuộc tính ID số 0; bản xuất hiện có một hộp dùng định danh dự phòng `CVAT-18218`. Không dùng riêng việc thiếu chuỗi pp_id=0 để suy thành một lần xóa thêm; số xóa/thêm trong bảng do phép ghép box chính thức tính. Không sửa hoặc khôi phục annotation thay người học.
+
+Đã đối chiếu ID của đủ 30 box gốc (`0–29`) với bản sau Save. Các ID số còn lại là `1–11, 20, 26, 29`, cộng một box ID dự phòng nêu trên. Theo xác nhận của người học, dùng 15 ID vắng mặt `12–19, 21–25, 27–28` làm danh sách box chủ động xóa. Chưa xác nhận ánh xạ box ID dự phòng với ID 0; không tự ghi ID 0 là đã xóa. Đối chiếu này chỉ xét ID, không mở lại hoặc đo hình học.
 
 Nguồn CSV v1 được bàn giao từ repo Day 24, commit `37b01274c2b8f313c9ebb2b2db0d7badb9061bfb`, đường dẫn `ket-qua/snapshots/r2_L1_K2.csv`; SHA256 `8191e17ee67ff9e51d54037a6b6047e02e56958b728eef07743d4485f75e5b68`. Đã đối chiếu hash với metadata và nguyên byte CSV tại commit nguồn. Đây là v1 của riêng L1, chưa đồng nghĩa cả nhóm Day 24 hoặc QC5 đã hoàn tất. s05f05 được chọn từ các frame L1 hiện có để triển khai T1 theo yêu cầu Lead; không ghi thành frame Coach chỉ định riêng khi chưa có thông tin đó.
 
@@ -51,7 +53,9 @@ Ba ID trên được chọn làm ví dụ từ nhóm 9 xe gần mà người h�
 | Frame | box_id | Class | pp_score | Vì sao không tin |
 |---|---|---|---|---|
 | s05f05 | pp_id=7 | Car | 0.8725 | Xe ở xa, em không nhìn rõ điểm mây nên độ tin cậy thấp; em giữ nguyên vì chưa đủ căn cứ sửa hoặc xóa. |
-| s05f05 | Chưa xác định ID box đã xóa | Chưa xác định | Chưa đối chiếu | Em thấy box ở vị trí trên cây/giữa đường nên chủ động xóa; cần xác định lại ID, chưa xác nhận khoảng cách hơn 50 m. |
-| | Chưa có ví dụ thứ ba | | | Không tự thêm box sai để đủ bảng. |
+| s05f05 | pp_id=12 | Cyclist | 0.7921 | Em đã chủ động xóa vì cho là box sai; ID này vắng trong bản sau Save. Chưa gắn được ghi chú vị trí cụ thể cho riêng ID này. |
+| s05f05 | pp_id=13 | Car | 0.7381 | Em đã chủ động xóa vì cho là box sai; ID này vắng trong bản sau Save. Chưa gắn được ghi chú vị trí cụ thể cho riêng ID này. |
+
+ID 12 và 13 được lấy làm hai ví dụ từ danh sách box đã xóa theo xác nhận của người học. Không mặc định chúng chính là box trên cây/giữa đường hoặc đã đo được ở ngoài 50 m. Đây là quyết định của người học, chưa phải nhãn chuẩn hay lỗi được AI xác minh.
 
 Em tin model hơn khi nhận diện xe gần xung quanh vì em nhìn rõ 9 xe trong 10 box đầu. Với xe xa như `pp_id=7`, điểm mây khó nhìn nên em ít tin và giữ trạng thái chưa chắc chắn. Nhận diện đúng xe vẫn cần kiểm tra độ ôm của box, nhất là phần gương.
