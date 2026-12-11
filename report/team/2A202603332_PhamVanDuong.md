@@ -2,8 +2,8 @@
 
 - MSSV: 2A202603332
 - Nhóm: NHOM47
-- Phần việc thực tế: setup máy P2 giữ task lo3–lo4; vòng 2 dùng máy P1 kiểm ba box lo1, sửa một box và xóa hai box; đã Save Job89.
-- Trạng thái: đã ghi từ lời em báo sau quan sát. Lo2, vòng 3 và exit ticket chưa hoàn tất; chưa xuất bản sau Save hoặc có xác minh khác người.
+- Phần việc thực tế: setup máy P2 giữ task lo3–lo4; vòng 2 dùng máy P1 xử lý sáu box được giao ở lo1–lo2: sửa một Car và xóa hai box ở lo1; sửa một Car và căn hai Cyclist ở lo2. Đã xác nhận Save Job89 và Job90.
+- Trạng thái: đã ghi từ lời em báo sau quan sát; sáu box ban đầu của vòng 2 đã được xử lý. Hai Cyclist lo2 còn không chắc chắn vì điểm mây không rõ. Chưa xuất bản sau Save hoặc có xác minh khác người; vòng 3 và exit ticket chưa hoàn tất. Sáu box được ghi nhận không mặc nhiên là tổng mọi lượt mở của cả nhóm.
 
 # Phiếu cá nhân · Day 25
 
@@ -13,7 +13,7 @@
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | | | |
 | Lô của tôi ở vòng 1 | | | |
-| Lô của tôi ở vòng 2 | lo1: sửa một Car và xóa hai box cây bị nhận thành Cyclist. Lo2 chưa kiểm được đúng ba box được giao. | s03f21/p15 (pp_id393): box lệch, đuôi thừa, đầu và chiều rộng thiếu. s05f39/p23 (pp_id676), s01f59/p24 (pp_id753): box trên cây, không phải Cyclist. Em đã sửa/xóa rồi Save Job89. | Xuất bản sau Save để đo trước/sau; nhờ P3 xác minh trên box khác ở vòng 3. Nhờ P1 chỉ cách lọc ServerID lo2 vì pp_id trống. Chưa kết luận lỗi cả lô. |
+| Lô của tôi ở vòng 2 | lo1: sửa một Car và xóa hai box cây bị nhận thành Cyclist. lo2: sửa chiều rộng một Car và căn hai Cyclist theo guideline; hai Cyclist còn khó xác nhận. | lo1: s03f21/p15 (pp_id393) lệch, đuôi thừa, đầu và chiều rộng thiếu; s05f39/p23 (pp_id676), s01f59/p24 (pp_id753) là box trên cây. lo2: s05f28/p4 (ServerID18187) thiếu rộng/chưa bao gương; s01f44/p6 (18102), s03f33/p6 (18155) điểm mây không rõ nên em căn theo guideline. Đã Save Job89 và Job90. | Xuất bản sau Save để đo trước/sau; nhờ P3 xác minh bản cuối trên box khác ở vòng 3. Không dùng việc căn theo guideline khi mây không rõ để tự kết luận box đúng hoặc cả lô sai kích thước. |
 | Lô của tôi ở vòng 3 | | | |
 | Một cảnh báo của script mà tôi cho là nhầm | | | |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
