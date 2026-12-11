@@ -1,0 +1,9 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo3,s01f33,p26,Car,2,P3,Y,E6,chinh,box,Y,pp_id 473; Task 5/Job 5 may P2; P3 bao: box thua co box nhung khong co vat; bang chung cam09; da sua trong CVAT; muc theo muc mac dinh bang ma loi Day 24 (E6/E3 = chinh)
+lo3,s05f24,p10,Pedestrian,2,P3,Y,E1,nang,box,Y,"pp_id 472; Task 5/Job 5 may P2; P3 bao: sai huong; bang chung cam01; da sua trong CVAT; muc nang theo P3 (P3 xac nhan lech > 90 do, nguoc dau)"
+lo3,s03f45,p23,Pedestrian,2,P3,Y,E6,chinh,box,Y,pp_id 544; Task 5/Job 5 may P2; P3 bao: box thua; bang chung cam09; da sua trong CVAT; muc theo muc mac dinh bang ma loi Day 24 (E6/E3 = chinh)
+lo4,s02f06,p30,Pedestrian,2,P3,Y,E6,chinh,box,Y,pp_id 828; Task 6/Job 6 may P2; P3 bao: box thua; bang chung cam07; da sua trong CVAT; muc theo muc mac dinh bang ma loi Day 24 (E6/E3 = chinh)
+lo4,s05f09,p1,Car,2,P3,Y,OK,,box,N,pp_id 949; Task 6/Job 6 may P2; P3 bao: khong phat hien loi
+lo4,s04f07,p22,Car,2,P3,Y,E1,nang,box,Y,"pp_id 823; Task 6/Job 6 may P2; P3 bao: sai huong + sai class + box chua bao het vat; bang chung cam06; da chinh trong CVAT; ma phu E4 va E3 ghi o dong opened=N ben duoi; muc nang theo P3 (P3 xac nhan lech > 90 do, nguoc dau)"
+lo4,s04f07,p22,Car,2,P3,N,E4,chinh,box,Y,pp_id 823; cung lan mo voi dong E1 o tren (khong tinh them luot); P3 bao sai class; class dung: Truck (P3 bao); muc chinh theo bang Day 24 (Car-Truck = chinh); nhom chot
+lo4,s04f07,p22,Car,2,P3,N,E3,chinh,box,Y,pp_id 823; cung lan mo voi dong E1 o tren (khong tinh them luot); P3 bao box chua bao het vat the; muc theo muc mac dinh bang ma loi Day 24 (E6/E3 = chinh)
