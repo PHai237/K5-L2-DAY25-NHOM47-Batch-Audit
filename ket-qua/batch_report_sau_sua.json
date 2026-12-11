@@ -1791,7 +1791,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ],
       "report_scope": "partial_after_save_export_lo1_lo5_only_not_final_qc",
       "input_version": {
@@ -4352,7 +4352,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ],
       "report_scope": "partial_after_save_export_lo1_lo5_only_not_final_qc",
       "input_version": {
@@ -6154,7 +6154,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ],
       "report_scope": "partial_after_save_export_lo1_lo5_only_not_final_qc",
       "input_version": {
@@ -8341,7 +8341,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ],
       "report_scope": "partial_after_save_export_lo1_lo5_only_not_final_qc",
       "input_version": {
@@ -8781,7 +8781,7 @@
         "status": "saved_human_export_pending_qc"
       },
       "limitations": [
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ]
     },
     "rule": "batch_rule_size"
@@ -10577,7 +10577,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ],
       "report_scope": "partial_after_save_export_lo1_lo5_only_not_final_qc",
       "input_version": {
@@ -10922,7 +10922,7 @@
         "status": "saved_human_export_pending_qc"
       },
       "limitations": [
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ]
     },
     "rule": "batch_rule_size"
@@ -12720,7 +12720,7 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ],
       "report_scope": "partial_after_save_export_lo1_lo5_only_not_final_qc",
       "input_version": {
@@ -13065,7 +13065,7 @@
         "status": "original_released_labels_no_saved_export_received"
       },
       "limitations": [
-        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; lo5 reported nine openings exceeds its six-opening cap and awaits clarification."
+        "Partial compilation: lo1-lo5 human-saved exports; lo6 original labels. No independent QC certification; Lead clarified lo5 used three continuous box-review openings; six extra edit-operation rows are not additional openings. Independent QC remains pending."
       ]
     },
     "rule": "batch_rule_size"
