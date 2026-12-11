@@ -1791,9 +1791,9 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ],
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo1_fixed.json",
         "sha256": "442ac76eca60ef39f689c462cbf80ddd0659e4693d5d5b38fda0c3c9b4855c25",
@@ -4352,9 +4352,9 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ],
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo2_fixed.json",
         "sha256": "0b502389bbdf883cb405b86f45929aa081dcf3609e05f6cacf38044b9087b72f",
@@ -6154,9 +6154,9 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ],
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo3_fixed.json",
         "sha256": "199d5e45106bc2a6f384917ac4c0e8a6d8487a896c4a76d88cd4361e40f0d586",
@@ -8341,9 +8341,9 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ],
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo4_fixed.json",
         "sha256": "91a66ecd614dbe1ab7ed32dbb41148a3272e2659e89ba25e3979e31b08e6b87b",
@@ -8774,14 +8774,14 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo4_fixed.json",
         "sha256": "91a66ecd614dbe1ab7ed32dbb41148a3272e2659e89ba25e3979e31b08e6b87b",
         "status": "saved_human_export_pending_independent_qc"
       },
       "limitations": [
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ]
     },
     "rule": "batch_rule_size"
@@ -8793,17 +8793,17 @@
     "evidence": {
       "classes": {
         "Car": {
-          "n": 122,
+          "n": 120,
           "n_frames": 6,
           "median_edges": [
-            4.11725,
-            1.74075,
+            4.123049999999999,
+            1.74165,
             1.5023
           ],
-          "outside_count": 38,
-          "outside_rate": 0.3114754098360656,
-          "median_base": -1.622825,
-          "n_ground_valid": 113,
+          "outside_count": 37,
+          "outside_rate": 0.30833333333333335,
+          "median_base": -1.6279,
+          "n_ground_valid": 111,
           "n_ground_frames": 6,
           "n_ground_missing": 9,
           "median_delta_ground": 0.1446880207061767,
@@ -8826,19 +8826,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E2": {
               "status": "screened",
-              "flagged": 36,
-              "evaluated": 113,
-              "rate": 0.3185840707964602,
+              "flagged": 35,
+              "evaluated": 111,
+              "rate": 0.3153153153153153,
               "not_evaluated": 9
             },
             "E3": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 122,
+              "evaluated": 120,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -8847,20 +8847,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E6": {
               "status": "screened",
-              "flagged": 10,
-              "evaluated": 122,
-              "rate": 0.08196721311475409,
+              "flagged": 9,
+              "evaluated": 120,
+              "rate": 0.075,
               "not_evaluated": 0
             },
             "E7": {
@@ -8868,18 +8868,18 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             }
           },
           "reference_base": -1.74,
-          "delta_reference": 0.11717500000000003,
+          "delta_reference": 0.11210000000000009,
           "peer_lots": [
             "lo1",
             "lo2",
@@ -9097,22 +9097,22 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "median_base_car": -1.622825,
+      "median_base_car": -1.6279,
       "median_base_cyclist": -1.5827499999999999,
       "median_base_pedestrian": -1.3837000000000002,
       "measurements": {
         "Car": {
-          "n": 122,
+          "n": 120,
           "n_frames": 6,
           "median_edges": [
-            4.11725,
-            1.74075,
+            4.123049999999999,
+            1.74165,
             1.5023
           ],
-          "outside_count": 38,
-          "outside_rate": 0.3114754098360656,
-          "median_base": -1.622825,
-          "n_ground_valid": 113,
+          "outside_count": 37,
+          "outside_rate": 0.30833333333333335,
+          "median_base": -1.6279,
+          "n_ground_valid": 111,
           "n_ground_frames": 6,
           "n_ground_missing": 9,
           "median_delta_ground": 0.1446880207061767,
@@ -9135,19 +9135,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E2": {
               "status": "screened",
-              "flagged": 36,
-              "evaluated": 113,
-              "rate": 0.3185840707964602,
+              "flagged": 35,
+              "evaluated": 111,
+              "rate": 0.3153153153153153,
               "not_evaluated": 9
             },
             "E3": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 122,
+              "evaluated": 120,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -9156,20 +9156,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E6": {
               "status": "screened",
-              "flagged": 10,
-              "evaluated": 122,
-              "rate": 0.08196721311475409,
+              "flagged": 9,
+              "evaluated": 120,
+              "rate": 0.075,
               "not_evaluated": 0
             },
             "E7": {
@@ -9177,14 +9177,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             }
           }
         },
@@ -9537,17 +9537,17 @@
           "type": "L-Z",
           "classes": {
             "Car": {
-              "n": 122,
+              "n": 120,
               "n_frames": 6,
               "median_edges": [
-                4.11725,
-                1.74075,
+                4.123049999999999,
+                1.74165,
                 1.5023
               ],
-              "outside_count": 38,
-              "outside_rate": 0.3114754098360656,
-              "median_base": -1.622825,
-              "n_ground_valid": 113,
+              "outside_count": 37,
+              "outside_rate": 0.30833333333333335,
+              "median_base": -1.6279,
+              "n_ground_valid": 111,
               "n_ground_frames": 6,
               "n_ground_missing": 9,
               "median_delta_ground": 0.1446880207061767,
@@ -9570,19 +9570,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 36,
-                  "evaluated": 113,
-                  "rate": 0.3185840707964602,
+                  "flagged": 35,
+                  "evaluated": 111,
+                  "rate": 0.3153153153153153,
                   "not_evaluated": 9
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 122,
+                  "evaluated": 120,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -9591,20 +9591,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E6": {
                   "status": "screened",
-                  "flagged": 10,
-                  "evaluated": 122,
-                  "rate": 0.08196721311475409,
+                  "flagged": 9,
+                  "evaluated": 120,
+                  "rate": 0.075,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -9612,18 +9612,18 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 }
               },
               "reference_base": -1.74,
-              "delta_reference": 0.11717500000000003,
+              "delta_reference": 0.11210000000000009,
               "peer_lots": [
                 "lo1",
                 "lo2",
@@ -9842,17 +9842,17 @@
           "type": "L-SIZE",
           "classes": {
             "Car": {
-              "n": 122,
+              "n": 120,
               "n_frames": 6,
               "median_edges": [
-                4.11725,
-                1.74075,
+                4.123049999999999,
+                1.74165,
                 1.5023
               ],
-              "outside_count": 38,
-              "outside_rate": 0.3114754098360656,
-              "median_base": -1.622825,
-              "n_ground_valid": 113,
+              "outside_count": 37,
+              "outside_rate": 0.30833333333333335,
+              "median_base": -1.6279,
+              "n_ground_valid": 111,
               "n_ground_frames": 6,
               "n_ground_missing": 9,
               "median_delta_ground": 0.1446880207061767,
@@ -9875,19 +9875,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 36,
-                  "evaluated": 113,
-                  "rate": 0.3185840707964602,
+                  "flagged": 35,
+                  "evaluated": 111,
+                  "rate": 0.3153153153153153,
                   "not_evaluated": 9
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 122,
+                  "evaluated": 120,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -9896,20 +9896,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E6": {
                   "status": "screened",
-                  "flagged": 10,
-                  "evaluated": 122,
-                  "rate": 0.08196721311475409,
+                  "flagged": 9,
+                  "evaluated": 120,
+                  "rate": 0.075,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -9917,14 +9917,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 }
               },
               "peer_lots": [
@@ -9940,8 +9940,8 @@
                 1.49535
               ],
               "edge_relative_deltas": [
-                0.02604199115319905,
-                0.006446577243293339,
+                0.027487383963615608,
+                0.006966928769657654,
                 0.004647741331460953
               ],
               "branch_a": false,
@@ -10163,17 +10163,17 @@
           "type": "L-NONE",
           "classes": {
             "Car": {
-              "n": 122,
+              "n": 120,
               "n_frames": 6,
               "median_edges": [
-                4.11725,
-                1.74075,
+                4.123049999999999,
+                1.74165,
                 1.5023
               ],
-              "outside_count": 38,
-              "outside_rate": 0.3114754098360656,
-              "median_base": -1.622825,
-              "n_ground_valid": 113,
+              "outside_count": 37,
+              "outside_rate": 0.30833333333333335,
+              "median_base": -1.6279,
+              "n_ground_valid": 111,
               "n_ground_frames": 6,
               "n_ground_missing": 9,
               "median_delta_ground": 0.1446880207061767,
@@ -10196,19 +10196,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 36,
-                  "evaluated": 113,
-                  "rate": 0.3185840707964602,
+                  "flagged": 35,
+                  "evaluated": 111,
+                  "rate": 0.3153153153153153,
                   "not_evaluated": 9
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 122,
+                  "evaluated": 120,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -10217,20 +10217,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E6": {
                   "status": "screened",
-                  "flagged": 10,
-                  "evaluated": 122,
-                  "rate": 0.08196721311475409,
+                  "flagged": 9,
+                  "evaluated": 120,
+                  "rate": 0.075,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -10238,14 +10238,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 122
+                  "not_evaluated": 120
                 }
               },
               "peer_lots": [
@@ -10577,12 +10577,12 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ],
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo5_fixed.json",
-        "sha256": "09a3a7530ca482ba03323fffdd93376876ebe7653391ca5b09b1f3e361dd5471",
+        "sha256": "55a9a54d6ee8727c02ff6b67df95d5430dce55890d515ed26453487733e07e9a",
         "status": "saved_human_export_pending_independent_qc"
       }
     },
@@ -10595,17 +10595,17 @@
     "evidence": {
       "classes": {
         "Car": {
-          "n": 122,
+          "n": 120,
           "n_frames": 6,
           "median_edges": [
-            4.11725,
-            1.74075,
+            4.123049999999999,
+            1.74165,
             1.5023
           ],
-          "outside_count": 38,
-          "outside_rate": 0.3114754098360656,
-          "median_base": -1.622825,
-          "n_ground_valid": 113,
+          "outside_count": 37,
+          "outside_rate": 0.30833333333333335,
+          "median_base": -1.6279,
+          "n_ground_valid": 111,
           "n_ground_frames": 6,
           "n_ground_missing": 9,
           "median_delta_ground": 0.1446880207061767,
@@ -10628,19 +10628,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E2": {
               "status": "screened",
-              "flagged": 36,
-              "evaluated": 113,
-              "rate": 0.3185840707964602,
+              "flagged": 35,
+              "evaluated": 111,
+              "rate": 0.3153153153153153,
               "not_evaluated": 9
             },
             "E3": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 122,
+              "evaluated": 120,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -10649,20 +10649,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E6": {
               "status": "screened",
-              "flagged": 10,
-              "evaluated": 122,
-              "rate": 0.08196721311475409,
+              "flagged": 9,
+              "evaluated": 120,
+              "rate": 0.075,
               "not_evaluated": 0
             },
             "E7": {
@@ -10670,14 +10670,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 122
+              "not_evaluated": 120
             }
           },
           "peer_lots": [
@@ -10693,8 +10693,8 @@
             1.49535
           ],
           "edge_relative_deltas": [
-            0.02604199115319905,
-            0.006446577243293339,
+            0.027487383963615608,
+            0.006966928769657654,
             0.004647741331460953
           ],
           "branch_a": false,
@@ -10915,14 +10915,14 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo5_fixed.json",
-        "sha256": "09a3a7530ca482ba03323fffdd93376876ebe7653391ca5b09b1f3e361dd5471",
+        "sha256": "55a9a54d6ee8727c02ff6b67df95d5430dce55890d515ed26453487733e07e9a",
         "status": "saved_human_export_pending_independent_qc"
       },
       "limitations": [
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ]
     },
     "rule": "batch_rule_size"
@@ -12720,9 +12720,9 @@
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
         "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ],
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo6_fixed.json",
         "sha256": "b58ca02857b78597a4ded2d430cfc1ff53d877f2ab906185dc8dad581514a9a0",
@@ -13058,14 +13058,14 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "report_scope": "all_six_human_saved_exports_not_final_independent_qc",
+      "report_scope": "all_six_human_saved_exports_after_lo5_round3_not_final_independent_qc",
       "input_version": {
         "file": "ket-qua/lo6_fixed.json",
         "sha256": "b58ca02857b78597a4ded2d430cfc1ff53d877f2ab906185dc8dad581514a9a0",
         "status": "saved_human_export_pending_independent_qc"
       },
       "limitations": [
-        "All six lots use received human-saved exports. Screening is not Gold comparison or independent QC. Lead directly confirmed six lo6 openings: four P1 and two P2, one continuous review per box, no reopenings; merged into audit log. Lo6 six-opening cap exhausted; independent QC remains pending."
+        "All six inputs are human-saved exports. Lead-confirmed audit openings total35: lo1=5,lo2=5,lo3=7,lo4=7,lo5=5,lo6=6. Five remaining slots retain per-lot allocations; screening is not verified error count or independent QC."
       ]
     },
     "rule": "batch_rule_size"

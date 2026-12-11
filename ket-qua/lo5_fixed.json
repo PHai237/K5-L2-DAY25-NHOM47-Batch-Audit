@@ -4,7 +4,7 @@
     "lot": "lo5",
     "task_id": 44,
     "job_id": 44,
-    "status": "human_saved_pending_independent_qc"
+    "status": "human_saved_after_round3_pending_independent_qc"
   },
   "frames": {
     "s01f18": [
@@ -1091,20 +1091,6 @@
         "occluded": false
       },
       {
-        "x": -26.0956,
-        "y": 7.2573,
-        "z": -0.8198,
-        "length": 4.0777,
-        "width": 1.7271,
-        "height": 1.5144,
-        "yaw": 4.8969,
-        "label": "Car",
-        "score": 0.29,
-        "pp_id": "810",
-        "warn": "",
-        "occluded": false
-      },
-      {
         "x": -4.2603,
         "y": -7.1337,
         "z": -1.5087,
@@ -1509,20 +1495,6 @@
         "label": "Car",
         "score": null,
         "pp_id": "498",
-        "warn": "",
-        "occluded": false
-      },
-      {
-        "x": 14.8586,
-        "y": 33.3344,
-        "z": -0.2137,
-        "length": 3.7288,
-        "width": 1.6602,
-        "height": 1.451,
-        "yaw": 4.9576,
-        "label": "Car",
-        "score": null,
-        "pp_id": "801",
         "warn": "",
         "occluded": false
       },
