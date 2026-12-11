@@ -1151,13 +1151,13 @@
                 "lo6"
               ],
               "peer_median_edges": [
-                4.0191,
-                1.7367,
+                4.0127500000000005,
+                1.7361499999999999,
                 1.4955500000000002
               ],
               "edge_relative_deltas": [
-                0.0047398671344331955,
-                0.004088213278055974,
+                0.006329823686997527,
+                0.003772715491172862,
                 0.004814282371034095
               ],
               "branch_a": false,
@@ -1787,8 +1787,8 @@
                 "lo5",
                 "lo6"
               ],
-              "peer_reverse_rate": 0.2851851851851852,
-              "peer_rate_delta": -0.02804232804232809,
+              "peer_reverse_rate": 0.2566137566137566,
+              "peer_rate_delta": 0.0005291005291004902,
               "sufficient_numeric_sample": true,
               "numeric_criteria_met": false,
               "alert": false,
@@ -1798,13 +1798,13 @@
         }
       },
       "limitations": [
-        "Screening flags only; no human audit/QC or correction has been performed.",
         "Unimplemented/manual E codes are null, not zero errors.",
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
-        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported."
+        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
       ],
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
         "file": "ket-qua/lo1_fixed.json",
         "sha256": "442ac76eca60ef39f689c462cbf80ddd0659e4693d5d5b38fda0c3c9b4855c25",
@@ -3350,12 +3350,12 @@
                 "lo6"
               ],
               "peer_median_edges": [
-                4.0191,
+                4.0127500000000005,
                 1.7296,
                 1.49535
               ],
               "edge_relative_deltas": [
-                0.09136373815033227,
+                0.09309077316055059,
                 0.05614014801110079,
                 0.04256528571906237
               ],
@@ -4365,13 +4365,13 @@
         }
       },
       "limitations": [
-        "Screening flags only; no human audit/QC or correction has been performed.",
         "Unimplemented/manual E codes are null, not zero errors.",
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
-        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported."
+        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
       ],
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
         "file": "ket-qua/lo2_fixed.json",
         "sha256": "0b502389bbdf883cb405b86f45929aa081dcf3609e05f6cacf38044b9087b72f",
@@ -4387,29 +4387,29 @@
     "evidence": {
       "classes": {
         "Car": {
-          "n": 138,
+          "n": 136,
           "n_frames": 6,
           "median_edges": [
-            4.0191,
-            1.7367,
+            4.0127500000000005,
+            1.7361499999999999,
             1.49535
           ],
           "outside_count": 54,
-          "outside_rate": 0.391304347826087,
-          "median_base": -1.71925,
-          "n_ground_valid": 130,
+          "outside_rate": 0.39705882352941174,
+          "median_base": -1.724875,
+          "n_ground_valid": 128,
           "n_ground_frames": 6,
           "n_ground_missing": 8,
           "median_delta_ground": 0.04915732269287121,
           "median_abs_delta_ground": 0.13249257202148446,
-          "n_xy_valid": 128,
+          "n_xy_valid": 126,
           "n_xy_frames": 6,
           "median_xy": [
-            0.07008790969848633,
+            0.0605921745300293,
             0.022043424658477306
           ],
-          "median_xy_norm": 0.07347263202429283,
-          "xy_same_direction_rate": 0.53125,
+          "median_xy_norm": 0.06447731527406748,
+          "xy_same_direction_rate": 0.5396825396825397,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -4420,20 +4420,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E2": {
               "status": "screened",
               "flagged": 30,
-              "evaluated": 130,
-              "rate": 0.23076923076923078,
+              "evaluated": 128,
+              "rate": 0.234375,
               "not_evaluated": 8
             },
             "E3": {
               "status": "screened",
               "flagged": 1,
-              "evaluated": 138,
-              "rate": 0.007246376811594203,
+              "evaluated": 136,
+              "rate": 0.007352941176470588,
               "not_evaluated": 0
             },
             "E4": {
@@ -4441,20 +4441,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E6": {
               "status": "screened",
               "flagged": 4,
-              "evaluated": 138,
-              "rate": 0.028985507246376812,
+              "evaluated": 136,
+              "rate": 0.029411764705882353,
               "not_evaluated": 0
             },
             "E7": {
@@ -4462,18 +4462,18 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             }
           },
           "reference_base": -1.74,
-          "delta_reference": 0.020750000000000046,
+          "delta_reference": 0.015125000000000055,
           "peer_lots": [
             "lo1",
             "lo2",
@@ -4513,8 +4513,8 @@
           "xy_same_direction_rate": 0.5789473684210527,
           "n_yaw_pairs": 17,
           "n_yaw_frames": 6,
-          "yaw_reverse_count": 7,
-          "yaw_reverse_rate": 0.4117647058823529,
+          "yaw_reverse_count": 8,
+          "yaw_reverse_rate": 0.47058823529411764,
           "E": {
             "E1": {
               "status": "not_implemented",
@@ -4589,29 +4589,29 @@
           "numeric_criteria_met": false
         },
         "Pedestrian": {
-          "n": 7,
+          "n": 6,
           "n_frames": 4,
           "median_edges": [
-            0.879,
-            0.7803,
-            1.7832
+            0.8689,
+            0.7815,
+            1.7700999999999998
           ],
-          "outside_count": 2,
-          "outside_rate": 0.2857142857142857,
-          "median_base": -1.7304,
-          "n_ground_valid": 7,
+          "outside_count": 1,
+          "outside_rate": 0.16666666666666666,
+          "median_base": -1.822625,
+          "n_ground_valid": 6,
           "n_ground_frames": 4,
           "n_ground_missing": 0,
-          "median_delta_ground": 0.004827409362793134,
-          "median_abs_delta_ground": 0.21588337764739984,
-          "n_xy_valid": 7,
+          "median_delta_ground": -0.10552798414230335,
+          "median_abs_delta_ground": 0.2593238202095032,
+          "n_xy_valid": 6,
           "n_xy_frames": 4,
           "median_xy": [
-            0.007241249084472656,
-            -0.008113861083984375
+            -0.007577419281005859,
+            -0.017181396484375
           ],
-          "median_xy_norm": 0.01087522091700082,
-          "xy_same_direction_rate": 0.5714285714285714,
+          "median_xy_norm": 0.018778116735004416,
+          "xy_same_direction_rate": 0.6666666666666666,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -4622,20 +4622,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E2": {
               "status": "screened",
-              "flagged": 2,
-              "evaluated": 7,
-              "rate": 0.2857142857142857,
+              "flagged": 3,
+              "evaluated": 6,
+              "rate": 0.5,
               "not_evaluated": 0
             },
             "E3": {
               "status": "screened",
-              "flagged": 1,
-              "evaluated": 7,
-              "rate": 0.14285714285714285,
+              "flagged": 0,
+              "evaluated": 6,
+              "rate": 0.0,
               "not_evaluated": 0
             },
             "E4": {
@@ -4643,19 +4643,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E6": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 7,
+              "evaluated": 6,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -4664,24 +4664,24 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             }
           },
           "reference_base": -1.46,
-          "delta_reference": -0.2704,
+          "delta_reference": -0.362625,
           "peer_lots": [
             "lo2",
             "lo5"
           ],
           "peer_median_ground_delta": 0.33131862368583676,
-          "peer_delta": 0.3264912143230436,
+          "peer_delta": 0.4368466078281401,
           "sufficient_numeric_sample": false,
           "alert": true,
           "numeric_criteria_met": false
@@ -4692,34 +4692,34 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "median_base_car": -1.71925,
+      "median_base_car": -1.724875,
       "median_base_cyclist": -1.54595,
-      "median_base_pedestrian": -1.7304,
+      "median_base_pedestrian": -1.822625,
       "measurements": {
         "Car": {
-          "n": 138,
+          "n": 136,
           "n_frames": 6,
           "median_edges": [
-            4.0191,
-            1.7367,
+            4.0127500000000005,
+            1.7361499999999999,
             1.49535
           ],
           "outside_count": 54,
-          "outside_rate": 0.391304347826087,
-          "median_base": -1.71925,
-          "n_ground_valid": 130,
+          "outside_rate": 0.39705882352941174,
+          "median_base": -1.724875,
+          "n_ground_valid": 128,
           "n_ground_frames": 6,
           "n_ground_missing": 8,
           "median_delta_ground": 0.04915732269287121,
           "median_abs_delta_ground": 0.13249257202148446,
-          "n_xy_valid": 128,
+          "n_xy_valid": 126,
           "n_xy_frames": 6,
           "median_xy": [
-            0.07008790969848633,
+            0.0605921745300293,
             0.022043424658477306
           ],
-          "median_xy_norm": 0.07347263202429283,
-          "xy_same_direction_rate": 0.53125,
+          "median_xy_norm": 0.06447731527406748,
+          "xy_same_direction_rate": 0.5396825396825397,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -4730,20 +4730,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E2": {
               "status": "screened",
               "flagged": 30,
-              "evaluated": 130,
-              "rate": 0.23076923076923078,
+              "evaluated": 128,
+              "rate": 0.234375,
               "not_evaluated": 8
             },
             "E3": {
               "status": "screened",
               "flagged": 1,
-              "evaluated": 138,
-              "rate": 0.007246376811594203,
+              "evaluated": 136,
+              "rate": 0.007352941176470588,
               "not_evaluated": 0
             },
             "E4": {
@@ -4751,20 +4751,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E6": {
               "status": "screened",
               "flagged": 4,
-              "evaluated": 138,
-              "rate": 0.028985507246376812,
+              "evaluated": 136,
+              "rate": 0.029411764705882353,
               "not_evaluated": 0
             },
             "E7": {
@@ -4772,14 +4772,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 138
+              "not_evaluated": 136
             }
           }
         },
@@ -4977,8 +4977,8 @@
           "xy_same_direction_rate": 0.5789473684210527,
           "n_yaw_pairs": 17,
           "n_yaw_frames": 6,
-          "yaw_reverse_count": 7,
-          "yaw_reverse_rate": 0.4117647058823529,
+          "yaw_reverse_count": 8,
+          "yaw_reverse_rate": 0.47058823529411764,
           "E": {
             "E1": {
               "status": "not_implemented",
@@ -5039,29 +5039,29 @@
           }
         },
         "Pedestrian": {
-          "n": 7,
+          "n": 6,
           "n_frames": 4,
           "median_edges": [
-            0.879,
-            0.7803,
-            1.7832
+            0.8689,
+            0.7815,
+            1.7700999999999998
           ],
-          "outside_count": 2,
-          "outside_rate": 0.2857142857142857,
-          "median_base": -1.7304,
-          "n_ground_valid": 7,
+          "outside_count": 1,
+          "outside_rate": 0.16666666666666666,
+          "median_base": -1.822625,
+          "n_ground_valid": 6,
           "n_ground_frames": 4,
           "n_ground_missing": 0,
-          "median_delta_ground": 0.004827409362793134,
-          "median_abs_delta_ground": 0.21588337764739984,
-          "n_xy_valid": 7,
+          "median_delta_ground": -0.10552798414230335,
+          "median_abs_delta_ground": 0.2593238202095032,
+          "n_xy_valid": 6,
           "n_xy_frames": 4,
           "median_xy": [
-            0.007241249084472656,
-            -0.008113861083984375
+            -0.007577419281005859,
+            -0.017181396484375
           ],
-          "median_xy_norm": 0.01087522091700082,
-          "xy_same_direction_rate": 0.5714285714285714,
+          "median_xy_norm": 0.018778116735004416,
+          "xy_same_direction_rate": 0.6666666666666666,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -5072,20 +5072,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E2": {
               "status": "screened",
-              "flagged": 2,
-              "evaluated": 7,
-              "rate": 0.2857142857142857,
+              "flagged": 3,
+              "evaluated": 6,
+              "rate": 0.5,
               "not_evaluated": 0
             },
             "E3": {
               "status": "screened",
-              "flagged": 1,
-              "evaluated": 7,
-              "rate": 0.14285714285714285,
+              "flagged": 0,
+              "evaluated": 6,
+              "rate": 0.0,
               "not_evaluated": 0
             },
             "E4": {
@@ -5093,19 +5093,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E6": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 7,
+              "evaluated": 6,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -5114,14 +5114,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 7
+              "not_evaluated": 6
             }
           }
         }
@@ -5132,29 +5132,29 @@
           "type": "L-Z",
           "classes": {
             "Car": {
-              "n": 138,
+              "n": 136,
               "n_frames": 6,
               "median_edges": [
-                4.0191,
-                1.7367,
+                4.0127500000000005,
+                1.7361499999999999,
                 1.49535
               ],
               "outside_count": 54,
-              "outside_rate": 0.391304347826087,
-              "median_base": -1.71925,
-              "n_ground_valid": 130,
+              "outside_rate": 0.39705882352941174,
+              "median_base": -1.724875,
+              "n_ground_valid": 128,
               "n_ground_frames": 6,
               "n_ground_missing": 8,
               "median_delta_ground": 0.04915732269287121,
               "median_abs_delta_ground": 0.13249257202148446,
-              "n_xy_valid": 128,
+              "n_xy_valid": 126,
               "n_xy_frames": 6,
               "median_xy": [
-                0.07008790969848633,
+                0.0605921745300293,
                 0.022043424658477306
               ],
-              "median_xy_norm": 0.07347263202429283,
-              "xy_same_direction_rate": 0.53125,
+              "median_xy_norm": 0.06447731527406748,
+              "xy_same_direction_rate": 0.5396825396825397,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -5165,20 +5165,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E2": {
                   "status": "screened",
                   "flagged": 30,
-                  "evaluated": 130,
-                  "rate": 0.23076923076923078,
+                  "evaluated": 128,
+                  "rate": 0.234375,
                   "not_evaluated": 8
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 1,
-                  "evaluated": 138,
-                  "rate": 0.007246376811594203,
+                  "evaluated": 136,
+                  "rate": 0.007352941176470588,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -5186,20 +5186,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 4,
-                  "evaluated": 138,
-                  "rate": 0.028985507246376812,
+                  "evaluated": 136,
+                  "rate": 0.029411764705882353,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -5207,18 +5207,18 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 }
               },
               "reference_base": -1.74,
-              "delta_reference": 0.020750000000000046,
+              "delta_reference": 0.015125000000000055,
               "peer_lots": [
                 "lo1",
                 "lo2",
@@ -5258,8 +5258,8 @@
               "xy_same_direction_rate": 0.5789473684210527,
               "n_yaw_pairs": 17,
               "n_yaw_frames": 6,
-              "yaw_reverse_count": 7,
-              "yaw_reverse_rate": 0.4117647058823529,
+              "yaw_reverse_count": 8,
+              "yaw_reverse_rate": 0.47058823529411764,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -5334,29 +5334,29 @@
               "numeric_criteria_met": false
             },
             "Pedestrian": {
-              "n": 7,
+              "n": 6,
               "n_frames": 4,
               "median_edges": [
-                0.879,
-                0.7803,
-                1.7832
+                0.8689,
+                0.7815,
+                1.7700999999999998
               ],
-              "outside_count": 2,
-              "outside_rate": 0.2857142857142857,
-              "median_base": -1.7304,
-              "n_ground_valid": 7,
+              "outside_count": 1,
+              "outside_rate": 0.16666666666666666,
+              "median_base": -1.822625,
+              "n_ground_valid": 6,
               "n_ground_frames": 4,
               "n_ground_missing": 0,
-              "median_delta_ground": 0.004827409362793134,
-              "median_abs_delta_ground": 0.21588337764739984,
-              "n_xy_valid": 7,
+              "median_delta_ground": -0.10552798414230335,
+              "median_abs_delta_ground": 0.2593238202095032,
+              "n_xy_valid": 6,
               "n_xy_frames": 4,
               "median_xy": [
-                0.007241249084472656,
-                -0.008113861083984375
+                -0.007577419281005859,
+                -0.017181396484375
               ],
-              "median_xy_norm": 0.01087522091700082,
-              "xy_same_direction_rate": 0.5714285714285714,
+              "median_xy_norm": 0.018778116735004416,
+              "xy_same_direction_rate": 0.6666666666666666,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -5367,20 +5367,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 2,
-                  "evaluated": 7,
-                  "rate": 0.2857142857142857,
+                  "flagged": 3,
+                  "evaluated": 6,
+                  "rate": 0.5,
                   "not_evaluated": 0
                 },
                 "E3": {
                   "status": "screened",
-                  "flagged": 1,
-                  "evaluated": 7,
-                  "rate": 0.14285714285714285,
+                  "flagged": 0,
+                  "evaluated": 6,
+                  "rate": 0.0,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -5388,19 +5388,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 7,
+                  "evaluated": 6,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -5409,24 +5409,24 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 }
               },
               "reference_base": -1.46,
-              "delta_reference": -0.2704,
+              "delta_reference": -0.362625,
               "peer_lots": [
                 "lo2",
                 "lo5"
               ],
               "peer_median_ground_delta": 0.33131862368583676,
-              "peer_delta": 0.3264912143230436,
+              "peer_delta": 0.4368466078281401,
               "sufficient_numeric_sample": false,
               "alert": true,
               "numeric_criteria_met": false
@@ -5438,29 +5438,29 @@
           "type": "L-NONE",
           "classes": {
             "Car": {
-              "n": 138,
+              "n": 136,
               "n_frames": 6,
               "median_edges": [
-                4.0191,
-                1.7367,
+                4.0127500000000005,
+                1.7361499999999999,
                 1.49535
               ],
               "outside_count": 54,
-              "outside_rate": 0.391304347826087,
-              "median_base": -1.71925,
-              "n_ground_valid": 130,
+              "outside_rate": 0.39705882352941174,
+              "median_base": -1.724875,
+              "n_ground_valid": 128,
               "n_ground_frames": 6,
               "n_ground_missing": 8,
               "median_delta_ground": 0.04915732269287121,
               "median_abs_delta_ground": 0.13249257202148446,
-              "n_xy_valid": 128,
+              "n_xy_valid": 126,
               "n_xy_frames": 6,
               "median_xy": [
-                0.07008790969848633,
+                0.0605921745300293,
                 0.022043424658477306
               ],
-              "median_xy_norm": 0.07347263202429283,
-              "xy_same_direction_rate": 0.53125,
+              "median_xy_norm": 0.06447731527406748,
+              "xy_same_direction_rate": 0.5396825396825397,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -5471,20 +5471,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E2": {
                   "status": "screened",
                   "flagged": 30,
-                  "evaluated": 130,
-                  "rate": 0.23076923076923078,
+                  "evaluated": 128,
+                  "rate": 0.234375,
                   "not_evaluated": 8
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 1,
-                  "evaluated": 138,
-                  "rate": 0.007246376811594203,
+                  "evaluated": 136,
+                  "rate": 0.007352941176470588,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -5492,20 +5492,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 4,
-                  "evaluated": 138,
-                  "rate": 0.028985507246376812,
+                  "evaluated": 136,
+                  "rate": 0.029411764705882353,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -5513,14 +5513,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 }
               },
               "peer_lots": [
@@ -5536,8 +5536,8 @@
                 1.4955500000000002
               ],
               "edge_relative_deltas": [
-                0.004717506779094438,
-                0.004104995374653031,
+                0.006290009038792399,
+                0.003787002775208048,
                 0.00013373006586214764
               ],
               "branch_a": false,
@@ -5572,8 +5572,8 @@
               "xy_same_direction_rate": 0.5789473684210527,
               "n_yaw_pairs": 17,
               "n_yaw_frames": 6,
-              "yaw_reverse_count": 7,
-              "yaw_reverse_rate": 0.4117647058823529,
+              "yaw_reverse_count": 8,
+              "yaw_reverse_rate": 0.47058823529411764,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -5656,29 +5656,29 @@
               "alert": false
             },
             "Pedestrian": {
-              "n": 7,
+              "n": 6,
               "n_frames": 4,
               "median_edges": [
-                0.879,
-                0.7803,
-                1.7832
+                0.8689,
+                0.7815,
+                1.7700999999999998
               ],
-              "outside_count": 2,
-              "outside_rate": 0.2857142857142857,
-              "median_base": -1.7304,
-              "n_ground_valid": 7,
+              "outside_count": 1,
+              "outside_rate": 0.16666666666666666,
+              "median_base": -1.822625,
+              "n_ground_valid": 6,
               "n_ground_frames": 4,
               "n_ground_missing": 0,
-              "median_delta_ground": 0.004827409362793134,
-              "median_abs_delta_ground": 0.21588337764739984,
-              "n_xy_valid": 7,
+              "median_delta_ground": -0.10552798414230335,
+              "median_abs_delta_ground": 0.2593238202095032,
+              "n_xy_valid": 6,
               "n_xy_frames": 4,
               "median_xy": [
-                0.007241249084472656,
-                -0.008113861083984375
+                -0.007577419281005859,
+                -0.017181396484375
               ],
-              "median_xy_norm": 0.01087522091700082,
-              "xy_same_direction_rate": 0.5714285714285714,
+              "median_xy_norm": 0.018778116735004416,
+              "xy_same_direction_rate": 0.6666666666666666,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -5689,20 +5689,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 2,
-                  "evaluated": 7,
-                  "rate": 0.2857142857142857,
+                  "flagged": 3,
+                  "evaluated": 6,
+                  "rate": 0.5,
                   "not_evaluated": 0
                 },
                 "E3": {
                   "status": "screened",
-                  "flagged": 1,
-                  "evaluated": 7,
-                  "rate": 0.14285714285714285,
+                  "flagged": 0,
+                  "evaluated": 6,
+                  "rate": 0.0,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -5710,19 +5710,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 7,
+                  "evaluated": 6,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -5731,14 +5731,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 }
               },
               "peer_lots": [
@@ -5751,9 +5751,9 @@
                 1.7116
               ],
               "edge_relative_deltas": [
-                0.03275077103833168,
-                0.09955611921369689,
-                0.04183220378593133
+                0.02088412395359085,
+                0.10124709363770878,
+                0.034178546389343145
               ],
               "branch_a": false,
               "branch_b": false,
@@ -5768,29 +5768,29 @@
           "type": "L-NONE",
           "classes": {
             "Car": {
-              "n": 138,
+              "n": 136,
               "n_frames": 6,
               "median_edges": [
-                4.0191,
-                1.7367,
+                4.0127500000000005,
+                1.7361499999999999,
                 1.49535
               ],
               "outside_count": 54,
-              "outside_rate": 0.391304347826087,
-              "median_base": -1.71925,
-              "n_ground_valid": 130,
+              "outside_rate": 0.39705882352941174,
+              "median_base": -1.724875,
+              "n_ground_valid": 128,
               "n_ground_frames": 6,
               "n_ground_missing": 8,
               "median_delta_ground": 0.04915732269287121,
               "median_abs_delta_ground": 0.13249257202148446,
-              "n_xy_valid": 128,
+              "n_xy_valid": 126,
               "n_xy_frames": 6,
               "median_xy": [
-                0.07008790969848633,
+                0.0605921745300293,
                 0.022043424658477306
               ],
-              "median_xy_norm": 0.07347263202429283,
-              "xy_same_direction_rate": 0.53125,
+              "median_xy_norm": 0.06447731527406748,
+              "xy_same_direction_rate": 0.5396825396825397,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -5801,20 +5801,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E2": {
                   "status": "screened",
                   "flagged": 30,
-                  "evaluated": 130,
-                  "rate": 0.23076923076923078,
+                  "evaluated": 128,
+                  "rate": 0.234375,
                   "not_evaluated": 8
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 1,
-                  "evaluated": 138,
-                  "rate": 0.007246376811594203,
+                  "evaluated": 136,
+                  "rate": 0.007352941176470588,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -5822,20 +5822,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 4,
-                  "evaluated": 138,
-                  "rate": 0.028985507246376812,
+                  "evaluated": 136,
+                  "rate": 0.029411764705882353,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -5843,14 +5843,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 138
+                  "not_evaluated": 136
                 }
               },
               "peer_lots": [
@@ -5864,7 +5864,7 @@
                 0.2106475830078125,
                 0.060157410800457
               ],
-              "peer_vector_delta": 0.1456354960181601,
+              "peer_vector_delta": 0.15482022333359874,
               "sufficient_numeric_sample": true,
               "numeric_criteria_met": false,
               "alert": false,
@@ -5896,8 +5896,8 @@
               "xy_same_direction_rate": 0.5789473684210527,
               "n_yaw_pairs": 17,
               "n_yaw_frames": 6,
-              "yaw_reverse_count": 7,
-              "yaw_reverse_rate": 0.4117647058823529,
+              "yaw_reverse_count": 8,
+              "yaw_reverse_rate": 0.47058823529411764,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -5974,29 +5974,29 @@
               "limitation": "Visible surface/sensor direction/occlusion bias; vector is NOT a correction parameter."
             },
             "Pedestrian": {
-              "n": 7,
+              "n": 6,
               "n_frames": 4,
               "median_edges": [
-                0.879,
-                0.7803,
-                1.7832
+                0.8689,
+                0.7815,
+                1.7700999999999998
               ],
-              "outside_count": 2,
-              "outside_rate": 0.2857142857142857,
-              "median_base": -1.7304,
-              "n_ground_valid": 7,
+              "outside_count": 1,
+              "outside_rate": 0.16666666666666666,
+              "median_base": -1.822625,
+              "n_ground_valid": 6,
               "n_ground_frames": 4,
               "n_ground_missing": 0,
-              "median_delta_ground": 0.004827409362793134,
-              "median_abs_delta_ground": 0.21588337764739984,
-              "n_xy_valid": 7,
+              "median_delta_ground": -0.10552798414230335,
+              "median_abs_delta_ground": 0.2593238202095032,
+              "n_xy_valid": 6,
               "n_xy_frames": 4,
               "median_xy": [
-                0.007241249084472656,
-                -0.008113861083984375
+                -0.007577419281005859,
+                -0.017181396484375
               ],
-              "median_xy_norm": 0.01087522091700082,
-              "xy_same_direction_rate": 0.5714285714285714,
+              "median_xy_norm": 0.018778116735004416,
+              "xy_same_direction_rate": 0.6666666666666666,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -6007,20 +6007,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 2,
-                  "evaluated": 7,
-                  "rate": 0.2857142857142857,
+                  "flagged": 3,
+                  "evaluated": 6,
+                  "rate": 0.5,
                   "not_evaluated": 0
                 },
                 "E3": {
                   "status": "screened",
-                  "flagged": 1,
-                  "evaluated": 7,
-                  "rate": 0.14285714285714285,
+                  "flagged": 0,
+                  "evaluated": 6,
+                  "rate": 0.0,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -6028,19 +6028,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 7,
+                  "evaluated": 6,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -6049,14 +6049,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 7
+                  "not_evaluated": 6
                 }
               },
               "peer_lots": [
@@ -6101,8 +6101,8 @@
               "xy_same_direction_rate": 0.5789473684210527,
               "n_yaw_pairs": 17,
               "n_yaw_frames": 6,
-              "yaw_reverse_count": 7,
-              "yaw_reverse_rate": 0.4117647058823529,
+              "yaw_reverse_count": 8,
+              "yaw_reverse_rate": 0.47058823529411764,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -6167,8 +6167,8 @@
                 "lo5",
                 "lo6"
               ],
-              "peer_reverse_rate": 0.22857142857142856,
-              "peer_rate_delta": 0.18319327731092436,
+              "peer_reverse_rate": 0.19999999999999998,
+              "peer_rate_delta": 0.2705882352941177,
               "sufficient_numeric_sample": true,
               "numeric_criteria_met": false,
               "alert": false,
@@ -6178,17 +6178,17 @@
         }
       },
       "limitations": [
-        "Screening flags only; no human audit/QC or correction has been performed.",
         "Unimplemented/manual E codes are null, not zero errors.",
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
-        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported."
+        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
       ],
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
-        "file": "data/lo3/prelabel.json",
-        "sha256": "7e32b4cd59255986aaadb7aab004e2abf9e34ad2a179e2c6727eef50eaec57c7",
-        "status": "original_no_saved_human_export_received"
+        "file": "ket-qua/lo3_fixed.json",
+        "sha256": "199d5e45106bc2a6f384917ac4c0e8a6d8487a896c4a76d88cd4361e40f0d586",
+        "status": "saved_human_export_pending_qc"
       }
     },
     "rule": "batch_rule_base"
@@ -6200,29 +6200,29 @@
     "evidence": {
       "classes": {
         "Car": {
-          "n": 135,
+          "n": 133,
           "n_frames": 6,
           "median_edges": [
             3.5398,
             1.4863,
             1.2741
           ],
-          "outside_count": 135,
+          "outside_count": 133,
           "outside_rate": 1.0,
           "median_base": -1.6988499999999997,
-          "n_ground_valid": 128,
+          "n_ground_valid": 126,
           "n_ground_frames": 6,
           "n_ground_missing": 7,
           "median_delta_ground": 0.09124023065567022,
           "median_abs_delta_ground": 0.15378053226470945,
-          "n_xy_valid": 116,
+          "n_xy_valid": 114,
           "n_xy_frames": 6,
           "median_xy": [
             0.08063352108001709,
-            0.08625569939613342
+            0.08059147000312805
           ],
-          "median_xy_norm": 0.1180754436793599,
-          "xy_same_direction_rate": 0.6120689655172413,
+          "median_xy_norm": 0.11400328836935647,
+          "xy_same_direction_rate": 0.6052631578947368,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -6233,20 +6233,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E2": {
               "status": "screened",
-              "flagged": 36,
-              "evaluated": 128,
-              "rate": 0.28125,
+              "flagged": 35,
+              "evaluated": 126,
+              "rate": 0.2777777777777778,
               "not_evaluated": 7
             },
             "E3": {
               "status": "screened",
-              "flagged": 48,
-              "evaluated": 135,
-              "rate": 0.35555555555555557,
+              "flagged": 47,
+              "evaluated": 133,
+              "rate": 0.3533834586466165,
               "not_evaluated": 0
             },
             "E4": {
@@ -6254,20 +6254,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E6": {
               "status": "screened",
               "flagged": 9,
-              "evaluated": 135,
-              "rate": 0.06666666666666667,
+              "evaluated": 133,
+              "rate": 0.06766917293233082,
               "not_evaluated": 0
             },
             "E7": {
@@ -6275,14 +6275,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             }
           },
           "reference_base": -1.74,
@@ -6298,6 +6298,101 @@
           "peer_delta": 0.012793441486358748,
           "sufficient_numeric_sample": true,
           "alert": false,
+          "numeric_criteria_met": false
+        },
+        "Truck": {
+          "n": 1,
+          "n_frames": 1,
+          "median_edges": [
+            5.960017255236906,
+            1.941139562519074,
+            2.7562083285633814
+          ],
+          "outside_count": 0,
+          "outside_rate": 0.0,
+          "median_base": -1.9446616681220408,
+          "n_ground_valid": 1,
+          "n_ground_frames": 1,
+          "n_ground_missing": 0,
+          "median_delta_ground": -0.008963158905732183,
+          "median_abs_delta_ground": 0.008963158905732183,
+          "n_xy_valid": 1,
+          "n_xy_frames": 1,
+          "median_xy": [
+            0.0963902473449707,
+            0.6831674575805664
+          ],
+          "median_xy_norm": 0.6899339496504862,
+          "xy_same_direction_rate": 1.0,
+          "n_yaw_pairs": 0,
+          "n_yaw_frames": 0,
+          "yaw_reverse_count": 0,
+          "yaw_reverse_rate": null,
+          "E": {
+            "E1": {
+              "status": "not_implemented",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E2": {
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
+              "not_evaluated": 0
+            },
+            "E3": {
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
+              "not_evaluated": 0
+            },
+            "E4": {
+              "status": "manual_required",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E5": {
+              "status": "not_measurable_from_boxes",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E6": {
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
+              "not_evaluated": 0
+            },
+            "E7": {
+              "status": "not_implemented",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E8": {
+              "status": "manual_required",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            }
+          },
+          "reference_base": -1.65,
+          "delta_reference": -0.29466166812204087,
+          "peer_lots": [],
+          "peer_median_ground_delta": null,
+          "peer_delta": null,
+          "sufficient_numeric_sample": false,
+          "alert": true,
           "numeric_criteria_met": false
         },
         "Cyclist": {
@@ -6324,10 +6419,10 @@
           ],
           "median_xy_norm": 0.034847132542531065,
           "xy_same_direction_rate": 0.6333333333333333,
-          "n_yaw_pairs": 15,
+          "n_yaw_pairs": 14,
           "n_yaw_frames": 4,
-          "yaw_reverse_count": 3,
-          "yaw_reverse_rate": 0.2,
+          "yaw_reverse_count": 2,
+          "yaw_reverse_rate": 0.14285714285714285,
           "E": {
             "E1": {
               "status": "not_implemented",
@@ -6402,21 +6497,21 @@
           "numeric_criteria_met": false
         },
         "Pedestrian": {
-          "n": 5,
-          "n_frames": 4,
+          "n": 4,
+          "n_frames": 3,
           "median_edges": [
-            0.8408,
-            0.7574,
-            1.7433
+            0.8142,
+            0.76435,
+            1.7344499999999998
           ],
-          "outside_count": 2,
-          "outside_rate": 0.4,
-          "median_base": -1.5667,
-          "n_ground_valid": 5,
-          "n_ground_frames": 4,
+          "outside_count": 1,
+          "outside_rate": 0.25,
+          "median_base": -1.665875,
+          "n_ground_valid": 4,
+          "n_ground_frames": 3,
           "n_ground_missing": 0,
-          "median_delta_ground": 0.01925168590545656,
-          "median_abs_delta_ground": 0.27525632972717284,
+          "median_delta_ground": 0.1472540078163147,
+          "median_abs_delta_ground": 0.3267002944946289,
           "n_xy_valid": 4,
           "n_xy_frames": 3,
           "median_xy": [
@@ -6435,20 +6530,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E2": {
               "status": "screened",
               "flagged": 2,
-              "evaluated": 5,
-              "rate": 0.4,
+              "evaluated": 4,
+              "rate": 0.5,
               "not_evaluated": 0
             },
             "E3": {
               "status": "screened",
               "flagged": 1,
-              "evaluated": 5,
-              "rate": 0.2,
+              "evaluated": 4,
+              "rate": 0.25,
               "not_evaluated": 0
             },
             "E4": {
@@ -6456,19 +6551,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E6": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 5,
+              "evaluated": 4,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -6477,62 +6572,65 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             }
           },
           "reference_base": -1.46,
-          "delta_reference": -0.10670000000000002,
+          "delta_reference": -0.20587500000000003,
           "peer_lots": [
             "lo2",
             "lo5"
           ],
           "peer_median_ground_delta": 0.33131862368583676,
-          "peer_delta": 0.3120669377803802,
+          "peer_delta": 0.18406461586952205,
           "sufficient_numeric_sample": false,
-          "alert": false,
+          "alert": true,
           "numeric_criteria_met": false
         }
       },
       "alert_classes": [
-        "Cyclist"
+        "Truck",
+        "Cyclist",
+        "Pedestrian"
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
       "median_base_car": -1.6988499999999997,
+      "median_base_truck": -1.9446616681220408,
       "median_base_cyclist": -1.1388500000000001,
-      "median_base_pedestrian": -1.5667,
+      "median_base_pedestrian": -1.665875,
       "measurements": {
         "Car": {
-          "n": 135,
+          "n": 133,
           "n_frames": 6,
           "median_edges": [
             3.5398,
             1.4863,
             1.2741
           ],
-          "outside_count": 135,
+          "outside_count": 133,
           "outside_rate": 1.0,
           "median_base": -1.6988499999999997,
-          "n_ground_valid": 128,
+          "n_ground_valid": 126,
           "n_ground_frames": 6,
           "n_ground_missing": 7,
           "median_delta_ground": 0.09124023065567022,
           "median_abs_delta_ground": 0.15378053226470945,
-          "n_xy_valid": 116,
+          "n_xy_valid": 114,
           "n_xy_frames": 6,
           "median_xy": [
             0.08063352108001709,
-            0.08625569939613342
+            0.08059147000312805
           ],
-          "median_xy_norm": 0.1180754436793599,
-          "xy_same_direction_rate": 0.6120689655172413,
+          "median_xy_norm": 0.11400328836935647,
+          "xy_same_direction_rate": 0.6052631578947368,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -6543,20 +6641,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E2": {
               "status": "screened",
-              "flagged": 36,
-              "evaluated": 128,
-              "rate": 0.28125,
+              "flagged": 35,
+              "evaluated": 126,
+              "rate": 0.2777777777777778,
               "not_evaluated": 7
             },
             "E3": {
               "status": "screened",
-              "flagged": 48,
-              "evaluated": 135,
-              "rate": 0.35555555555555557,
+              "flagged": 47,
+              "evaluated": 133,
+              "rate": 0.3533834586466165,
               "not_evaluated": 0
             },
             "E4": {
@@ -6564,20 +6662,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E6": {
               "status": "screened",
               "flagged": 9,
-              "evaluated": 135,
-              "rate": 0.06666666666666667,
+              "evaluated": 133,
+              "rate": 0.06766917293233082,
               "not_evaluated": 0
             },
             "E7": {
@@ -6585,38 +6683,41 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             }
           }
         },
         "Truck": {
-          "n": 0,
-          "n_frames": 0,
+          "n": 1,
+          "n_frames": 1,
           "median_edges": [
-            null,
-            null,
-            null
+            5.960017255236906,
+            1.941139562519074,
+            2.7562083285633814
           ],
           "outside_count": 0,
-          "outside_rate": null,
-          "median_base": null,
-          "n_ground_valid": 0,
-          "n_ground_frames": 0,
+          "outside_rate": 0.0,
+          "median_base": -1.9446616681220408,
+          "n_ground_valid": 1,
+          "n_ground_frames": 1,
           "n_ground_missing": 0,
-          "median_delta_ground": null,
-          "median_abs_delta_ground": null,
-          "n_xy_valid": 0,
-          "n_xy_frames": 0,
-          "median_xy": null,
-          "median_xy_norm": null,
-          "xy_same_direction_rate": null,
+          "median_delta_ground": -0.008963158905732183,
+          "median_abs_delta_ground": 0.008963158905732183,
+          "n_xy_valid": 1,
+          "n_xy_frames": 1,
+          "median_xy": [
+            0.0963902473449707,
+            0.6831674575805664
+          ],
+          "median_xy_norm": 0.6899339496504862,
+          "xy_same_direction_rate": 1.0,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -6627,20 +6728,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 0
+              "not_evaluated": 1
             },
             "E2": {
-              "status": "no_valid_sample",
-              "flagged": null,
-              "evaluated": 0,
-              "rate": null,
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
               "not_evaluated": 0
             },
             "E3": {
-              "status": "no_valid_sample",
-              "flagged": null,
-              "evaluated": 0,
-              "rate": null,
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
               "not_evaluated": 0
             },
             "E4": {
@@ -6648,20 +6749,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 0
+              "not_evaluated": 1
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 0
+              "not_evaluated": 1
             },
             "E6": {
-              "status": "no_valid_sample",
-              "flagged": null,
-              "evaluated": 0,
-              "rate": null,
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
               "not_evaluated": 0
             },
             "E7": {
@@ -6669,14 +6770,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 0
+              "not_evaluated": 1
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 0
+              "not_evaluated": 1
             }
           }
         },
@@ -6788,10 +6889,10 @@
           ],
           "median_xy_norm": 0.034847132542531065,
           "xy_same_direction_rate": 0.6333333333333333,
-          "n_yaw_pairs": 15,
+          "n_yaw_pairs": 14,
           "n_yaw_frames": 4,
-          "yaw_reverse_count": 3,
-          "yaw_reverse_rate": 0.2,
+          "yaw_reverse_count": 2,
+          "yaw_reverse_rate": 0.14285714285714285,
           "E": {
             "E1": {
               "status": "not_implemented",
@@ -6852,21 +6953,21 @@
           }
         },
         "Pedestrian": {
-          "n": 5,
-          "n_frames": 4,
+          "n": 4,
+          "n_frames": 3,
           "median_edges": [
-            0.8408,
-            0.7574,
-            1.7433
+            0.8142,
+            0.76435,
+            1.7344499999999998
           ],
-          "outside_count": 2,
-          "outside_rate": 0.4,
-          "median_base": -1.5667,
-          "n_ground_valid": 5,
-          "n_ground_frames": 4,
+          "outside_count": 1,
+          "outside_rate": 0.25,
+          "median_base": -1.665875,
+          "n_ground_valid": 4,
+          "n_ground_frames": 3,
           "n_ground_missing": 0,
-          "median_delta_ground": 0.01925168590545656,
-          "median_abs_delta_ground": 0.27525632972717284,
+          "median_delta_ground": 0.1472540078163147,
+          "median_abs_delta_ground": 0.3267002944946289,
           "n_xy_valid": 4,
           "n_xy_frames": 3,
           "median_xy": [
@@ -6885,20 +6986,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E2": {
               "status": "screened",
               "flagged": 2,
-              "evaluated": 5,
-              "rate": 0.4,
+              "evaluated": 4,
+              "rate": 0.5,
               "not_evaluated": 0
             },
             "E3": {
               "status": "screened",
               "flagged": 1,
-              "evaluated": 5,
-              "rate": 0.2,
+              "evaluated": 4,
+              "rate": 0.25,
               "not_evaluated": 0
             },
             "E4": {
@@ -6906,19 +7007,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E6": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 5,
+              "evaluated": 4,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -6927,14 +7028,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             }
           }
         }
@@ -6945,29 +7046,29 @@
           "type": "L-Z",
           "classes": {
             "Car": {
-              "n": 135,
+              "n": 133,
               "n_frames": 6,
               "median_edges": [
                 3.5398,
                 1.4863,
                 1.2741
               ],
-              "outside_count": 135,
+              "outside_count": 133,
               "outside_rate": 1.0,
               "median_base": -1.6988499999999997,
-              "n_ground_valid": 128,
+              "n_ground_valid": 126,
               "n_ground_frames": 6,
               "n_ground_missing": 7,
               "median_delta_ground": 0.09124023065567022,
               "median_abs_delta_ground": 0.15378053226470945,
-              "n_xy_valid": 116,
+              "n_xy_valid": 114,
               "n_xy_frames": 6,
               "median_xy": [
                 0.08063352108001709,
-                0.08625569939613342
+                0.08059147000312805
               ],
-              "median_xy_norm": 0.1180754436793599,
-              "xy_same_direction_rate": 0.6120689655172413,
+              "median_xy_norm": 0.11400328836935647,
+              "xy_same_direction_rate": 0.6052631578947368,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -6978,20 +7079,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 36,
-                  "evaluated": 128,
-                  "rate": 0.28125,
+                  "flagged": 35,
+                  "evaluated": 126,
+                  "rate": 0.2777777777777778,
                   "not_evaluated": 7
                 },
                 "E3": {
                   "status": "screened",
-                  "flagged": 48,
-                  "evaluated": 135,
-                  "rate": 0.35555555555555557,
+                  "flagged": 47,
+                  "evaluated": 133,
+                  "rate": 0.3533834586466165,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -6999,20 +7100,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 9,
-                  "evaluated": 135,
-                  "rate": 0.06666666666666667,
+                  "evaluated": 133,
+                  "rate": 0.06766917293233082,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -7020,14 +7121,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 }
               },
               "reference_base": -1.74,
@@ -7043,6 +7144,101 @@
               "peer_delta": 0.012793441486358748,
               "sufficient_numeric_sample": true,
               "alert": false,
+              "numeric_criteria_met": false
+            },
+            "Truck": {
+              "n": 1,
+              "n_frames": 1,
+              "median_edges": [
+                5.960017255236906,
+                1.941139562519074,
+                2.7562083285633814
+              ],
+              "outside_count": 0,
+              "outside_rate": 0.0,
+              "median_base": -1.9446616681220408,
+              "n_ground_valid": 1,
+              "n_ground_frames": 1,
+              "n_ground_missing": 0,
+              "median_delta_ground": -0.008963158905732183,
+              "median_abs_delta_ground": 0.008963158905732183,
+              "n_xy_valid": 1,
+              "n_xy_frames": 1,
+              "median_xy": [
+                0.0963902473449707,
+                0.6831674575805664
+              ],
+              "median_xy_norm": 0.6899339496504862,
+              "xy_same_direction_rate": 1.0,
+              "n_yaw_pairs": 0,
+              "n_yaw_frames": 0,
+              "yaw_reverse_count": 0,
+              "yaw_reverse_rate": null,
+              "E": {
+                "E1": {
+                  "status": "not_implemented",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E2": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E3": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E4": {
+                  "status": "manual_required",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E5": {
+                  "status": "not_measurable_from_boxes",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E6": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E7": {
+                  "status": "not_implemented",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E8": {
+                  "status": "manual_required",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                }
+              },
+              "reference_base": -1.65,
+              "delta_reference": -0.29466166812204087,
+              "peer_lots": [],
+              "peer_median_ground_delta": null,
+              "peer_delta": null,
+              "sufficient_numeric_sample": false,
+              "alert": true,
               "numeric_criteria_met": false
             },
             "Cyclist": {
@@ -7069,10 +7265,10 @@
               ],
               "median_xy_norm": 0.034847132542531065,
               "xy_same_direction_rate": 0.6333333333333333,
-              "n_yaw_pairs": 15,
+              "n_yaw_pairs": 14,
               "n_yaw_frames": 4,
-              "yaw_reverse_count": 3,
-              "yaw_reverse_rate": 0.2,
+              "yaw_reverse_count": 2,
+              "yaw_reverse_rate": 0.14285714285714285,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -7147,21 +7343,21 @@
               "numeric_criteria_met": false
             },
             "Pedestrian": {
-              "n": 5,
-              "n_frames": 4,
+              "n": 4,
+              "n_frames": 3,
               "median_edges": [
-                0.8408,
-                0.7574,
-                1.7433
+                0.8142,
+                0.76435,
+                1.7344499999999998
               ],
-              "outside_count": 2,
-              "outside_rate": 0.4,
-              "median_base": -1.5667,
-              "n_ground_valid": 5,
-              "n_ground_frames": 4,
+              "outside_count": 1,
+              "outside_rate": 0.25,
+              "median_base": -1.665875,
+              "n_ground_valid": 4,
+              "n_ground_frames": 3,
               "n_ground_missing": 0,
-              "median_delta_ground": 0.01925168590545656,
-              "median_abs_delta_ground": 0.27525632972717284,
+              "median_delta_ground": 0.1472540078163147,
+              "median_abs_delta_ground": 0.3267002944946289,
               "n_xy_valid": 4,
               "n_xy_frames": 3,
               "median_xy": [
@@ -7180,20 +7376,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E2": {
                   "status": "screened",
                   "flagged": 2,
-                  "evaluated": 5,
-                  "rate": 0.4,
+                  "evaluated": 4,
+                  "rate": 0.5,
                   "not_evaluated": 0
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 1,
-                  "evaluated": 5,
-                  "rate": 0.2,
+                  "evaluated": 4,
+                  "rate": 0.25,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -7201,19 +7397,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 5,
+                  "evaluated": 4,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -7222,26 +7418,26 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 }
               },
               "reference_base": -1.46,
-              "delta_reference": -0.10670000000000002,
+              "delta_reference": -0.20587500000000003,
               "peer_lots": [
                 "lo2",
                 "lo5"
               ],
               "peer_median_ground_delta": 0.33131862368583676,
-              "peer_delta": 0.3120669377803802,
+              "peer_delta": 0.18406461586952205,
               "sufficient_numeric_sample": false,
-              "alert": false,
+              "alert": true,
               "numeric_criteria_met": false
             }
           }
@@ -7251,29 +7447,29 @@
           "type": "L-SIZE",
           "classes": {
             "Car": {
-              "n": 135,
+              "n": 133,
               "n_frames": 6,
               "median_edges": [
                 3.5398,
                 1.4863,
                 1.2741
               ],
-              "outside_count": 135,
+              "outside_count": 133,
               "outside_rate": 1.0,
               "median_base": -1.6988499999999997,
-              "n_ground_valid": 128,
+              "n_ground_valid": 126,
               "n_ground_frames": 6,
               "n_ground_missing": 7,
               "median_delta_ground": 0.09124023065567022,
               "median_abs_delta_ground": 0.15378053226470945,
-              "n_xy_valid": 116,
+              "n_xy_valid": 114,
               "n_xy_frames": 6,
               "median_xy": [
                 0.08063352108001709,
-                0.08625569939613342
+                0.08059147000312805
               ],
-              "median_xy_norm": 0.1180754436793599,
-              "xy_same_direction_rate": 0.6120689655172413,
+              "median_xy_norm": 0.11400328836935647,
+              "xy_same_direction_rate": 0.6052631578947368,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -7284,20 +7480,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 36,
-                  "evaluated": 128,
-                  "rate": 0.28125,
+                  "flagged": 35,
+                  "evaluated": 126,
+                  "rate": 0.2777777777777778,
                   "not_evaluated": 7
                 },
                 "E3": {
                   "status": "screened",
-                  "flagged": 48,
-                  "evaluated": 135,
-                  "rate": 0.35555555555555557,
+                  "flagged": 47,
+                  "evaluated": 133,
+                  "rate": 0.3533834586466165,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -7305,20 +7501,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 9,
-                  "evaluated": 135,
-                  "rate": 0.06666666666666667,
+                  "evaluated": 133,
+                  "rate": 0.06766917293233082,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -7326,14 +7522,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 }
               },
               "peer_lots": [
@@ -7345,12 +7541,12 @@
               ],
               "peer_median_edges": [
                 4.03815,
-                1.7367,
+                1.7361499999999999,
                 1.4955500000000002
               ],
               "edge_relative_deltas": [
                 0.12341047261741145,
-                0.14418149363735822,
+                0.14391037640756843,
                 0.14807261542576322
               ],
               "branch_a": false,
@@ -7358,6 +7554,101 @@
               "sufficient_numeric_sample": true,
               "numeric_criteria_met": true,
               "alert": true
+            },
+            "Truck": {
+              "n": 1,
+              "n_frames": 1,
+              "median_edges": [
+                5.960017255236906,
+                1.941139562519074,
+                2.7562083285633814
+              ],
+              "outside_count": 0,
+              "outside_rate": 0.0,
+              "median_base": -1.9446616681220408,
+              "n_ground_valid": 1,
+              "n_ground_frames": 1,
+              "n_ground_missing": 0,
+              "median_delta_ground": -0.008963158905732183,
+              "median_abs_delta_ground": 0.008963158905732183,
+              "n_xy_valid": 1,
+              "n_xy_frames": 1,
+              "median_xy": [
+                0.0963902473449707,
+                0.6831674575805664
+              ],
+              "median_xy_norm": 0.6899339496504862,
+              "xy_same_direction_rate": 1.0,
+              "n_yaw_pairs": 0,
+              "n_yaw_frames": 0,
+              "yaw_reverse_count": 0,
+              "yaw_reverse_rate": null,
+              "E": {
+                "E1": {
+                  "status": "not_implemented",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E2": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E3": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E4": {
+                  "status": "manual_required",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E5": {
+                  "status": "not_measurable_from_boxes",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E6": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E7": {
+                  "status": "not_implemented",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E8": {
+                  "status": "manual_required",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                }
+              },
+              "peer_lots": [],
+              "peer_median_edges": null,
+              "edge_relative_deltas": null,
+              "branch_a": false,
+              "branch_b": false,
+              "sufficient_numeric_sample": false,
+              "numeric_criteria_met": false,
+              "alert": false
             },
             "Cyclist": {
               "n": 30,
@@ -7383,10 +7674,10 @@
               ],
               "median_xy_norm": 0.034847132542531065,
               "xy_same_direction_rate": 0.6333333333333333,
-              "n_yaw_pairs": 15,
+              "n_yaw_pairs": 14,
               "n_yaw_frames": 4,
-              "yaw_reverse_count": 3,
-              "yaw_reverse_rate": 0.2,
+              "yaw_reverse_count": 2,
+              "yaw_reverse_rate": 0.14285714285714285,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -7469,21 +7760,21 @@
               "alert": false
             },
             "Pedestrian": {
-              "n": 5,
-              "n_frames": 4,
+              "n": 4,
+              "n_frames": 3,
               "median_edges": [
-                0.8408,
-                0.7574,
-                1.7433
+                0.8142,
+                0.76435,
+                1.7344499999999998
               ],
-              "outside_count": 2,
-              "outside_rate": 0.4,
-              "median_base": -1.5667,
-              "n_ground_valid": 5,
-              "n_ground_frames": 4,
+              "outside_count": 1,
+              "outside_rate": 0.25,
+              "median_base": -1.665875,
+              "n_ground_valid": 4,
+              "n_ground_frames": 3,
               "n_ground_missing": 0,
-              "median_delta_ground": 0.01925168590545656,
-              "median_abs_delta_ground": 0.27525632972717284,
+              "median_delta_ground": 0.1472540078163147,
+              "median_abs_delta_ground": 0.3267002944946289,
               "n_xy_valid": 4,
               "n_xy_frames": 3,
               "median_xy": [
@@ -7502,20 +7793,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E2": {
                   "status": "screened",
                   "flagged": 2,
-                  "evaluated": 5,
-                  "rate": 0.4,
+                  "evaluated": 4,
+                  "rate": 0.5,
                   "not_evaluated": 0
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 1,
-                  "evaluated": 5,
-                  "rate": 0.2,
+                  "evaluated": 4,
+                  "rate": 0.25,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -7523,19 +7814,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 5,
+                  "evaluated": 4,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -7544,14 +7835,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 }
               },
               "peer_lots": [
@@ -7564,9 +7855,9 @@
                 1.7116
               ],
               "edge_relative_deltas": [
-                0.01213100308415338,
-                0.06728669062213766,
-                0.018520682402430433
+                0.04338375679248052,
+                0.07708025082787295,
+                0.013350081794811786
               ],
               "branch_a": false,
               "branch_b": false,
@@ -7581,29 +7872,29 @@
           "type": "L-NONE",
           "classes": {
             "Car": {
-              "n": 135,
+              "n": 133,
               "n_frames": 6,
               "median_edges": [
                 3.5398,
                 1.4863,
                 1.2741
               ],
-              "outside_count": 135,
+              "outside_count": 133,
               "outside_rate": 1.0,
               "median_base": -1.6988499999999997,
-              "n_ground_valid": 128,
+              "n_ground_valid": 126,
               "n_ground_frames": 6,
               "n_ground_missing": 7,
               "median_delta_ground": 0.09124023065567022,
               "median_abs_delta_ground": 0.15378053226470945,
-              "n_xy_valid": 116,
+              "n_xy_valid": 114,
               "n_xy_frames": 6,
               "median_xy": [
                 0.08063352108001709,
-                0.08625569939613342
+                0.08059147000312805
               ],
-              "median_xy_norm": 0.1180754436793599,
-              "xy_same_direction_rate": 0.6120689655172413,
+              "median_xy_norm": 0.11400328836935647,
+              "xy_same_direction_rate": 0.6052631578947368,
               "n_yaw_pairs": 0,
               "n_yaw_frames": 0,
               "yaw_reverse_count": 0,
@@ -7614,20 +7905,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E2": {
                   "status": "screened",
-                  "flagged": 36,
-                  "evaluated": 128,
-                  "rate": 0.28125,
+                  "flagged": 35,
+                  "evaluated": 126,
+                  "rate": 0.2777777777777778,
                   "not_evaluated": 7
                 },
                 "E3": {
                   "status": "screened",
-                  "flagged": 48,
-                  "evaluated": 135,
-                  "rate": 0.35555555555555557,
+                  "flagged": 47,
+                  "evaluated": 133,
+                  "rate": 0.3533834586466165,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -7635,20 +7926,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 9,
-                  "evaluated": 135,
-                  "rate": 0.06666666666666667,
+                  "evaluated": 133,
+                  "rate": 0.06766917293233082,
                   "not_evaluated": 0
                 },
                 "E7": {
@@ -7656,14 +7947,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 135
+                  "not_evaluated": 133
                 }
               },
               "peer_lots": [
@@ -7677,8 +7968,102 @@
                 0.2106475830078125,
                 0.022043424658477306
               ],
-              "peer_vector_delta": 0.1450064568422691,
+              "peer_vector_delta": 0.14258867385821322,
               "sufficient_numeric_sample": true,
+              "numeric_criteria_met": false,
+              "alert": false,
+              "limitation": "Visible surface/sensor direction/occlusion bias; vector is NOT a correction parameter."
+            },
+            "Truck": {
+              "n": 1,
+              "n_frames": 1,
+              "median_edges": [
+                5.960017255236906,
+                1.941139562519074,
+                2.7562083285633814
+              ],
+              "outside_count": 0,
+              "outside_rate": 0.0,
+              "median_base": -1.9446616681220408,
+              "n_ground_valid": 1,
+              "n_ground_frames": 1,
+              "n_ground_missing": 0,
+              "median_delta_ground": -0.008963158905732183,
+              "median_abs_delta_ground": 0.008963158905732183,
+              "n_xy_valid": 1,
+              "n_xy_frames": 1,
+              "median_xy": [
+                0.0963902473449707,
+                0.6831674575805664
+              ],
+              "median_xy_norm": 0.6899339496504862,
+              "xy_same_direction_rate": 1.0,
+              "n_yaw_pairs": 0,
+              "n_yaw_frames": 0,
+              "yaw_reverse_count": 0,
+              "yaw_reverse_rate": null,
+              "E": {
+                "E1": {
+                  "status": "not_implemented",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E2": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E3": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E4": {
+                  "status": "manual_required",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E5": {
+                  "status": "not_measurable_from_boxes",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E6": {
+                  "status": "screened",
+                  "flagged": 0,
+                  "evaluated": 1,
+                  "rate": 0.0,
+                  "not_evaluated": 0
+                },
+                "E7": {
+                  "status": "not_implemented",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                },
+                "E8": {
+                  "status": "manual_required",
+                  "flagged": null,
+                  "evaluated": null,
+                  "rate": null,
+                  "not_evaluated": 1
+                }
+              },
+              "peer_lots": [],
+              "peer_median_xy": null,
+              "peer_vector_delta": null,
+              "sufficient_numeric_sample": false,
               "numeric_criteria_met": false,
               "alert": false,
               "limitation": "Visible surface/sensor direction/occlusion bias; vector is NOT a correction parameter."
@@ -7707,10 +8092,10 @@
               ],
               "median_xy_norm": 0.034847132542531065,
               "xy_same_direction_rate": 0.6333333333333333,
-              "n_yaw_pairs": 15,
+              "n_yaw_pairs": 14,
               "n_yaw_frames": 4,
-              "yaw_reverse_count": 3,
-              "yaw_reverse_rate": 0.2,
+              "yaw_reverse_count": 2,
+              "yaw_reverse_rate": 0.14285714285714285,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -7787,21 +8172,21 @@
               "limitation": "Visible surface/sensor direction/occlusion bias; vector is NOT a correction parameter."
             },
             "Pedestrian": {
-              "n": 5,
-              "n_frames": 4,
+              "n": 4,
+              "n_frames": 3,
               "median_edges": [
-                0.8408,
-                0.7574,
-                1.7433
+                0.8142,
+                0.76435,
+                1.7344499999999998
               ],
-              "outside_count": 2,
-              "outside_rate": 0.4,
-              "median_base": -1.5667,
-              "n_ground_valid": 5,
-              "n_ground_frames": 4,
+              "outside_count": 1,
+              "outside_rate": 0.25,
+              "median_base": -1.665875,
+              "n_ground_valid": 4,
+              "n_ground_frames": 3,
               "n_ground_missing": 0,
-              "median_delta_ground": 0.01925168590545656,
-              "median_abs_delta_ground": 0.27525632972717284,
+              "median_delta_ground": 0.1472540078163147,
+              "median_abs_delta_ground": 0.3267002944946289,
               "n_xy_valid": 4,
               "n_xy_frames": 3,
               "median_xy": [
@@ -7820,20 +8205,20 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E2": {
                   "status": "screened",
                   "flagged": 2,
-                  "evaluated": 5,
-                  "rate": 0.4,
+                  "evaluated": 4,
+                  "rate": 0.5,
                   "not_evaluated": 0
                 },
                 "E3": {
                   "status": "screened",
                   "flagged": 1,
-                  "evaluated": 5,
-                  "rate": 0.2,
+                  "evaluated": 4,
+                  "rate": 0.25,
                   "not_evaluated": 0
                 },
                 "E4": {
@@ -7841,19 +8226,19 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E5": {
                   "status": "not_measurable_from_boxes",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E6": {
                   "status": "screened",
                   "flagged": 0,
-                  "evaluated": 5,
+                  "evaluated": 4,
                   "rate": 0.0,
                   "not_evaluated": 0
                 },
@@ -7862,14 +8247,14 @@
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 },
                 "E8": {
                   "status": "manual_required",
                   "flagged": null,
                   "evaluated": null,
                   "rate": null,
-                  "not_evaluated": 5
+                  "not_evaluated": 4
                 }
               },
               "peer_lots": [
@@ -7912,10 +8297,10 @@
               ],
               "median_xy_norm": 0.034847132542531065,
               "xy_same_direction_rate": 0.6333333333333333,
-              "n_yaw_pairs": 15,
+              "n_yaw_pairs": 14,
               "n_yaw_frames": 4,
-              "yaw_reverse_count": 3,
-              "yaw_reverse_rate": 0.2,
+              "yaw_reverse_count": 2,
+              "yaw_reverse_rate": 0.14285714285714285,
               "E": {
                 "E1": {
                   "status": "not_implemented",
@@ -7981,7 +8366,7 @@
                 "lo6"
               ],
               "peer_reverse_rate": 0.31375661375661373,
-              "peer_rate_delta": -0.11375661375661372,
+              "peer_rate_delta": -0.17089947089947088,
               "sufficient_numeric_sample": true,
               "numeric_criteria_met": false,
               "alert": false,
@@ -7991,17 +8376,17 @@
         }
       },
       "limitations": [
-        "Screening flags only; no human audit/QC or correction has been performed.",
         "Unimplemented/manual E codes are null, not zero errors.",
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
-        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported."
+        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
       ],
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
-        "file": "data/lo4/prelabel.json",
-        "sha256": "72fe39f42ba3a35270000db354af63bbe1ffaa2e10d6fb8f12c6d736962bf921",
-        "status": "original_no_saved_human_export_received"
+        "file": "ket-qua/lo4_fixed.json",
+        "sha256": "91a66ecd614dbe1ab7ed32dbb41148a3272e2659e89ba25e3979e31b08e6b87b",
+        "status": "saved_human_export_pending_qc"
       }
     },
     "rule": "batch_rule_base"
@@ -8013,29 +8398,29 @@
     "evidence": {
       "classes": {
         "Car": {
-          "n": 135,
+          "n": 133,
           "n_frames": 6,
           "median_edges": [
             3.5398,
             1.4863,
             1.2741
           ],
-          "outside_count": 135,
+          "outside_count": 133,
           "outside_rate": 1.0,
           "median_base": -1.6988499999999997,
-          "n_ground_valid": 128,
+          "n_ground_valid": 126,
           "n_ground_frames": 6,
           "n_ground_missing": 7,
           "median_delta_ground": 0.09124023065567022,
           "median_abs_delta_ground": 0.15378053226470945,
-          "n_xy_valid": 116,
+          "n_xy_valid": 114,
           "n_xy_frames": 6,
           "median_xy": [
             0.08063352108001709,
-            0.08625569939613342
+            0.08059147000312805
           ],
-          "median_xy_norm": 0.1180754436793599,
-          "xy_same_direction_rate": 0.6120689655172413,
+          "median_xy_norm": 0.11400328836935647,
+          "xy_same_direction_rate": 0.6052631578947368,
           "n_yaw_pairs": 0,
           "n_yaw_frames": 0,
           "yaw_reverse_count": 0,
@@ -8046,20 +8431,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E2": {
               "status": "screened",
-              "flagged": 36,
-              "evaluated": 128,
-              "rate": 0.28125,
+              "flagged": 35,
+              "evaluated": 126,
+              "rate": 0.2777777777777778,
               "not_evaluated": 7
             },
             "E3": {
               "status": "screened",
-              "flagged": 48,
-              "evaluated": 135,
-              "rate": 0.35555555555555557,
+              "flagged": 47,
+              "evaluated": 133,
+              "rate": 0.3533834586466165,
               "not_evaluated": 0
             },
             "E4": {
@@ -8067,20 +8452,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E6": {
               "status": "screened",
               "flagged": 9,
-              "evaluated": 135,
-              "rate": 0.06666666666666667,
+              "evaluated": 133,
+              "rate": 0.06766917293233082,
               "not_evaluated": 0
             },
             "E7": {
@@ -8088,14 +8473,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 135
+              "not_evaluated": 133
             }
           },
           "peer_lots": [
@@ -8107,12 +8492,12 @@
           ],
           "peer_median_edges": [
             4.03815,
-            1.7367,
+            1.7361499999999999,
             1.4955500000000002
           ],
           "edge_relative_deltas": [
             0.12341047261741145,
-            0.14418149363735822,
+            0.14391037640756843,
             0.14807261542576322
           ],
           "branch_a": false,
@@ -8120,6 +8505,101 @@
           "sufficient_numeric_sample": true,
           "numeric_criteria_met": true,
           "alert": true
+        },
+        "Truck": {
+          "n": 1,
+          "n_frames": 1,
+          "median_edges": [
+            5.960017255236906,
+            1.941139562519074,
+            2.7562083285633814
+          ],
+          "outside_count": 0,
+          "outside_rate": 0.0,
+          "median_base": -1.9446616681220408,
+          "n_ground_valid": 1,
+          "n_ground_frames": 1,
+          "n_ground_missing": 0,
+          "median_delta_ground": -0.008963158905732183,
+          "median_abs_delta_ground": 0.008963158905732183,
+          "n_xy_valid": 1,
+          "n_xy_frames": 1,
+          "median_xy": [
+            0.0963902473449707,
+            0.6831674575805664
+          ],
+          "median_xy_norm": 0.6899339496504862,
+          "xy_same_direction_rate": 1.0,
+          "n_yaw_pairs": 0,
+          "n_yaw_frames": 0,
+          "yaw_reverse_count": 0,
+          "yaw_reverse_rate": null,
+          "E": {
+            "E1": {
+              "status": "not_implemented",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E2": {
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
+              "not_evaluated": 0
+            },
+            "E3": {
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
+              "not_evaluated": 0
+            },
+            "E4": {
+              "status": "manual_required",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E5": {
+              "status": "not_measurable_from_boxes",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E6": {
+              "status": "screened",
+              "flagged": 0,
+              "evaluated": 1,
+              "rate": 0.0,
+              "not_evaluated": 0
+            },
+            "E7": {
+              "status": "not_implemented",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            },
+            "E8": {
+              "status": "manual_required",
+              "flagged": null,
+              "evaluated": null,
+              "rate": null,
+              "not_evaluated": 1
+            }
+          },
+          "peer_lots": [],
+          "peer_median_edges": null,
+          "edge_relative_deltas": null,
+          "branch_a": false,
+          "branch_b": false,
+          "sufficient_numeric_sample": false,
+          "numeric_criteria_met": false,
+          "alert": false
         },
         "Cyclist": {
           "n": 30,
@@ -8145,10 +8625,10 @@
           ],
           "median_xy_norm": 0.034847132542531065,
           "xy_same_direction_rate": 0.6333333333333333,
-          "n_yaw_pairs": 15,
+          "n_yaw_pairs": 14,
           "n_yaw_frames": 4,
-          "yaw_reverse_count": 3,
-          "yaw_reverse_rate": 0.2,
+          "yaw_reverse_count": 2,
+          "yaw_reverse_rate": 0.14285714285714285,
           "E": {
             "E1": {
               "status": "not_implemented",
@@ -8231,21 +8711,21 @@
           "alert": false
         },
         "Pedestrian": {
-          "n": 5,
-          "n_frames": 4,
+          "n": 4,
+          "n_frames": 3,
           "median_edges": [
-            0.8408,
-            0.7574,
-            1.7433
+            0.8142,
+            0.76435,
+            1.7344499999999998
           ],
-          "outside_count": 2,
-          "outside_rate": 0.4,
-          "median_base": -1.5667,
-          "n_ground_valid": 5,
-          "n_ground_frames": 4,
+          "outside_count": 1,
+          "outside_rate": 0.25,
+          "median_base": -1.665875,
+          "n_ground_valid": 4,
+          "n_ground_frames": 3,
           "n_ground_missing": 0,
-          "median_delta_ground": 0.01925168590545656,
-          "median_abs_delta_ground": 0.27525632972717284,
+          "median_delta_ground": 0.1472540078163147,
+          "median_abs_delta_ground": 0.3267002944946289,
           "n_xy_valid": 4,
           "n_xy_frames": 3,
           "median_xy": [
@@ -8264,20 +8744,20 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E2": {
               "status": "screened",
               "flagged": 2,
-              "evaluated": 5,
-              "rate": 0.4,
+              "evaluated": 4,
+              "rate": 0.5,
               "not_evaluated": 0
             },
             "E3": {
               "status": "screened",
               "flagged": 1,
-              "evaluated": 5,
-              "rate": 0.2,
+              "evaluated": 4,
+              "rate": 0.25,
               "not_evaluated": 0
             },
             "E4": {
@@ -8285,19 +8765,19 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E5": {
               "status": "not_measurable_from_boxes",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E6": {
               "status": "screened",
               "flagged": 0,
-              "evaluated": 5,
+              "evaluated": 4,
               "rate": 0.0,
               "not_evaluated": 0
             },
@@ -8306,14 +8786,14 @@
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             },
             "E8": {
               "status": "manual_required",
               "flagged": null,
               "evaluated": null,
               "rate": null,
-              "not_evaluated": 5
+              "not_evaluated": 4
             }
           },
           "peer_lots": [
@@ -8326,9 +8806,9 @@
             1.7116
           ],
           "edge_relative_deltas": [
-            0.01213100308415338,
-            0.06728669062213766,
-            0.018520682402430433
+            0.04338375679248052,
+            0.07708025082787295,
+            0.013350081794811786
           ],
           "branch_a": false,
           "branch_b": false,
@@ -8342,12 +8822,15 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
-        "file": "data/lo4/prelabel.json",
-        "sha256": "72fe39f42ba3a35270000db354af63bbe1ffaa2e10d6fb8f12c6d736962bf921",
-        "status": "original_no_saved_human_export_received"
-      }
+        "file": "ket-qua/lo4_fixed.json",
+        "sha256": "91a66ecd614dbe1ab7ed32dbb41148a3272e2659e89ba25e3979e31b08e6b87b",
+        "status": "saved_human_export_pending_qc"
+      },
+      "limitations": [
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
+      ]
     },
     "rule": "batch_rule_size"
   },
@@ -9500,12 +9983,12 @@
                 "lo6"
               ],
               "peer_median_edges": [
-                4.0191,
+                4.0127500000000005,
                 1.7296,
                 1.49535
               ],
               "edge_relative_deltas": [
-                0.02415963772984009,
+                0.025780325213382138,
                 0.0065911193339500684,
                 0.005583976995352291
               ],
@@ -10138,17 +10621,17 @@
         }
       },
       "limitations": [
-        "Screening flags only; no human audit/QC or correction has been performed.",
         "Unimplemented/manual E codes are null, not zero errors.",
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
-        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported."
+        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
       ],
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
         "file": "data/lo5/prelabel.json",
         "sha256": "971766dc405215e9079185c62c2e1f3c1bd560b61df854c207b2e4431893e5f2",
-        "status": "original_no_saved_human_export_received"
+        "status": "original_released_labels_no_saved_export_received"
       }
     },
     "rule": "batch_rule_base"
@@ -10253,12 +10736,12 @@
             "lo6"
           ],
           "peer_median_edges": [
-            4.0191,
+            4.0127500000000005,
             1.7296,
             1.49535
           ],
           "edge_relative_deltas": [
-            0.02415963772984009,
+            0.025780325213382138,
             0.0065911193339500684,
             0.005583976995352291
           ],
@@ -10480,12 +10963,15 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
         "file": "data/lo5/prelabel.json",
         "sha256": "971766dc405215e9079185c62c2e1f3c1bd560b61df854c207b2e4431893e5f2",
-        "status": "original_no_saved_human_export_received"
-      }
+        "status": "original_released_labels_no_saved_export_received"
+      },
+      "limitations": [
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
+      ]
     },
     "rule": "batch_rule_size"
   },
@@ -11643,12 +12129,12 @@
               ],
               "peer_median_edges": [
                 4.03815,
-                1.7367,
+                1.7361499999999999,
                 1.49535
               ],
               "edge_relative_deltas": [
                 0.011317063506803837,
-                0.008867392180572309,
+                0.008553408403651597,
                 0.00013374795198450862
               ],
               "branch_a": false,
@@ -12278,8 +12764,8 @@
                 "lo4",
                 "lo5"
               ],
-              "peer_reverse_rate": 0.22857142857142856,
-              "peer_rate_delta": 0.14179894179894179,
+              "peer_reverse_rate": 0.19999999999999998,
+              "peer_rate_delta": 0.17037037037037037,
               "sufficient_numeric_sample": true,
               "numeric_criteria_met": false,
               "alert": false,
@@ -12289,17 +12775,17 @@
         }
       },
       "limitations": [
-        "Screening flags only; no human audit/QC or correction has been performed.",
         "Unimplemented/manual E codes are null, not zero errors.",
         "Missing/insufficient sample or fewer than two eligible peer lots is not a negative result.",
         "Peer baseline is the median of eligible other-lot class medians (equal lot weights).",
-        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported."
+        "LiDAR and original prelabels stay local; only derived numeric label statistics are exported.",
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
       ],
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
         "file": "data/lo6/prelabel.json",
         "sha256": "d6fad5f9c3fda093d0ee7e3ba692d807bfbf608ee360e1dae2778aa16a0d8fb9",
-        "status": "original_no_saved_human_export_received"
+        "status": "original_released_labels_no_saved_export_received"
       }
     },
     "rule": "batch_rule_base"
@@ -12405,12 +12891,12 @@
           ],
           "peer_median_edges": [
             4.03815,
-            1.7367,
+            1.7361499999999999,
             1.49535
           ],
           "edge_relative_deltas": [
             0.011317063506803837,
-            0.008867392180572309,
+            0.008553408403651597,
             0.00013374795198450862
           ],
           "branch_a": false,
@@ -12640,12 +13126,15 @@
       ],
       "status": "exploratory_only",
       "human_confirmation": "pending",
-      "report_scope": "partial_after_save_export_lo1_lo2_only_not_final_qc",
+      "report_scope": "partial_after_save_export_lo1_lo4_only_not_final_qc",
       "input_version": {
         "file": "data/lo6/prelabel.json",
         "sha256": "d6fad5f9c3fda093d0ee7e3ba692d807bfbf608ee360e1dae2778aa16a0d8fb9",
-        "status": "original_no_saved_human_export_received"
-      }
+        "status": "original_released_labels_no_saved_export_received"
+      },
+      "limitations": [
+        "Partial compilation: lo1-lo4 human-saved exports; lo5-lo6 original labels. Screening flags are not verified annotation errors or completed independent QC."
+      ]
     },
     "rule": "batch_rule_size"
   }

@@ -3,7 +3,7 @@
 - MSSV: 2A202603353
 - Nhóm: NHOM47
 - Phần việc thực tế: vòng 2 kiểm lo3–lo4 trên máy P2 và gửi nhật ký qua PR #1; vòng 3 kiểm bốn box khác ở lo1–lo2 trên máy P1, sửa hai Car và xóa một box ma; xác nhận Save Job89 và Job90.
-- Trạng thái: ghi từ báo cáo thực tế của em và nhật ký PR #1; đã xuất lo1–lo2 sau Save và đo thay đổi; lo3–lo4 trên máy P2 vẫn chưa nhận bản xuất. Cyclist ServerID18186 còn chưa xác định vì điểm mây không rõ; các sửa mới ở vòng 3 chưa được người khác xác minh. Chưa coi là QC T6 hoàn tất; exit ticket còn chờ.
+- Trạng thái: ghi từ báo cáo thực tế của em và nhật ký PR #1; đã xuất lo1–lo2 sau Save và đo thay đổi; đã nhận bản xuất v2 lo3–lo4 từ máy P2, kiểm đủ hash và đo thay đổi so với nhãn gốc; chưa có QC độc lập sau sửa. Cyclist ServerID18186 còn chưa xác định vì điểm mây không rõ; các sửa mới ở vòng 3 chưa được người khác xác minh. Chưa coi là QC T6 hoàn tất; exit ticket còn chờ.
 
 # Phiếu cá nhân · Day 25
 
