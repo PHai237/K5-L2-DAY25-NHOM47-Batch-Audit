@@ -57,13 +57,13 @@ Giữ nguyên MSSV thật trong bảng và tên báo cáo cá nhân. **Lỗi tư
 
 ## Máy giữ task gốc
 
-Lead đã xác nhận chia máy dưới đây. Task ở nguyên máy, người đổi chỗ theo bảng xoay vòng **nhóm 4 người** chính thức phía trên; các bảng nhóm 3 và 5 chỉ giữ làm tham chiếu. P2 đã gửi biên nhận setup qua Lead; chưa kiểm độc lập trực tiếp máy P2. Chưa có biên nhận máy P3–P4.
+Lead đã xác nhận chia máy dưới đây. Task ở nguyên máy, người đổi chỗ theo bảng xoay vòng **nhóm 4 người** chính thức phía trên; các bảng nhóm 3 và 5 chỉ giữ làm tham chiếu. P2 và P3 đã gửi biên nhận setup qua Lead; chưa kiểm độc lập trực tiếp các máy đó. Chưa có biên nhận setup máy P4.
 
 | Máy | Task gốc được giữ | Dữ liệu local | Task ID / Job ID |
 | --- | --- | --- | --- |
 | P1 | lo1, lo2 | Đủ lo1–lo6 để tổng hợp | lo1: Task 100 / Job 89; lo2: Task 101 / Job 90 |
 | P2 | lo3, lo4 | Có đủ lo1–lo6 local theo biên nhận; chỉ giữ task lo3–lo4 | lo3: Task 5 / Job 5; lo4: Task 6 / Job 6 |
-| P3 | lo5 | lo5 | Chưa ghi nhận ID |
+| P3 | lo5 | lo5 | Task 44 / Job 44 (theo biên nhận máy P3) |
 | P4 | lo6 | lo6 | Chưa ghi nhận ID |
 
 Trên máy P1, lệnh tạo task phải có `--lot 1 --lot 2`; không bỏ tùy chọn `--lot`. Đã tạo hai task `D25-NHOM47-lo1` và `D25-NHOM47-lo2` ngày 11/12/2026; xác minh lúc 16:49 GMT+7: mỗi task 6 frame, lo1 có 220 box và lo2 có 145 box, counts theo class và danh sách frame khớp nguồn. Đây là xác minh nạp task, chưa phải quan sát hoặc kết quả audit/QC. Không tạo task lo3–lo6 trên máy P1.
@@ -71,5 +71,7 @@ Trên máy P1, lệnh tạo task phải có `--lot 1 --lot 2`; không bỏ tùy 
 Theo biên nhận P2 gửi qua Lead: Python 3.12.10, CVAT server/SDK 2.83.0, numpy 2.5.5, scipy 1.18.1; setup lo3/lo4 báo sẵn sàng. Lo3 có 183 box (Car 138, Cyclist 38, Pedestrian 7), lo4 có 170 box (Car 135, Cyclist 30, Pedestrian 5), mỗi lô 6 frame khớp danh sách kế hoạch; import không bỏ qua box. P2 xác nhận đã mở **0 lượt** box của sáu lô Day25, kể cả T1. Đây chỉ là xác nhận của P2, không đại diện số lượt của cả nhóm. Repo máy P2 mới ở `90acd15` tại thời điểm báo cáo nên cần lấy cập nhật T3 `09b3eb2` trước vòng 1. Task/Job ID là riêng từng máy, không dùng Task 5/6 của P2 để mở task trên P1.
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
+
+Theo biên nhận máy P3 gửi qua Lead: lo5 Task44/Job44 có đúng sáu frame, annotation hiện có 179 shape và được giữ nguyên; không chạy lại `prelabel.py create` hay import đè. Nguồn phát hành có 182 box; chênh lệch này chưa chứng minh lỗi hoặc xác định ai đã sửa/xóa. Lead xác nhận lo5 chưa có ai soi trước khi P4 bắt đầu vòng 2: 0 lượt đã dùng tại thời điểm xác nhận, không đại diện các lô khác. P4 được thực hiện ba lượt vòng 2 theo danh sách kế hoạch sau ánh xạ ID trên bản Save hiện tại; hai lượt vòng 3 dành P1, một lượt dự phòng chưa dùng. Chưa ghi audit/fix log cho các lượt chưa thực hiện. Vòng 1 P3 đọc báo cáo T3; vòng 2 P4 làm lo5 tại máy P3; vòng 3 P1 xác minh trên bản sau sửa.
 
 Trên máy P2 (CVAT 2.83.0, cvat-sdk 2.83.0), đã tạo hai task `D25-NHOM47-lo3` và `D25-NHOM47-lo4` ngày 11/12/2026 bằng `--lot 3 --lot 4`. Khi nạp, mỗi task có 6 frame; lo3 có 183 box (Car 138, Cyclist 38, Pedestrian 7), lo4 có 170 box (Car 135, Cyclist 30, Pedestrian 5); danh sách frame và counts theo class khớp `prelabel.json`. Từ vòng 2, annotation của hai task đã được P3 sửa tay theo `ket-qua/audit_log.csv`.
