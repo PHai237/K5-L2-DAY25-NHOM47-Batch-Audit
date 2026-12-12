@@ -24,10 +24,12 @@ Phân công và MSSV thật ở [TEAM.md](../../TEAM.md). Nhóm giữ task gốc
 
 Không tìm đáp án hoặc lỗi Coach cài vào lô. Các cờ thăm dò không phải nhãn lỗi; 60boxQCOK không chứng minh toàn bộ dữ liệu đúng hoặc mọi phép sửa được recheck độc lập. Quyết định ở decision/diagnosis đã được Lead duyệt; không tự tạo thời gian hay bằng chứng quan sát camera cho từng box.
 
-T7–T8: chưa nhận nội dung phản biện/đáp án, chưa có kết luận sau công bố. Slide4 giữ mục chưa nhận thông tin; không viết điều bỏ sót giả hoặc tự tạo verdict_revised.json. Mỗi người cần duyệt phiếu cá nhân và trả lời bằng hiểu biết của mình, nhất là nhận xét đổi quyết định. T1 ví dụ checks.py bắt đúng/bỏ sót vẫn chưa đủ thông tin.
+T7–T8: chưa nhận nội dung phản biện/đáp án, chưa có kết luận sau công bố. Slide4 giữ mục chưa nhận thông tin; không viết điều bỏ sót giả hoặc tự tạo verdict_revised.json. Đã nhận báo cáo/exit ticket được duyệt của P1–P4; các nhận xét chưa có bằng chứng riêng được giữ rõ, không tự bổ sung. T1 đã ghép pp13/p14 có cờ và pp12/p13 không cờ với các quyết định xóa đã xác nhận; chưa coi mãE8 là nguyên nhân đã kiểm đúng.
 
-Checker MSSV chỉ nhận chữ số trong khi nhóm có MSSV2A...: giữ đúng MSSV, không sửa checker Student để lách. Cần báo Coach bằng lỗi thực tế. Chưa tạo lock-d25/submit-d25, chưa nộp URL LMS thay thành viên. Hồ sơ Git hoàn thành không đồng nghĩa đã nộp LMS hoặc đúng hạn lớp.
+Checker MSSV chỉ nhận chữ số trong khi nhóm có MSSV2A...: giữ đúng MSSV, không sửa checker Student để lách. Theo hướng dẫn Coach được người học chuyển lại: MSSV ghi theo định dạng hiện có, Coach sẽ có cách kiểm riêng. Giữ nguyên MSSV thật2A..., không sửa checker hoặc rút gọn ID để làm lệnh báo đạt. Lệnh lock/submit của bản Student vẫn có thể dừng vì regex số; đây là giới hạn tương thích đã ghi, không giả báo pass. Chưa tạo lock-d25/submit-d25, chưa nộp URL LMS thay thành viên. Hồ sơ Git hoàn thành không đồng nghĩa đã nộp LMS hoặc đúng hạn lớp.
 
 ## Bằng chứng
 
 [Kế hoạch](../../ket-qua/audit_plan.md), [T1](../../ket-qua/prelabel_report.md), [báo cáo script](../../ket-qua/batch_report_sau_sua.json), [audit](../../ket-qua/audit_log.csv), [fix](../../ket-qua/fix_log.csv), [QC](../../ket-qua/qc.csv), [quyết định](../../ket-qua/decision.md), [T5](../../ket-qua/model_defect_report.md), [ticket](../../ket-qua/tickets/).
+
+Phần chuẩn bị T7–T8 và kịch bản trình bày/phản biện nằm trong [t7_t8.md](t7_t8.md). Kịch bản không phải biên bản buổi phản biện đã diễn ra; chưa tạo verdict_revised.json khi chưa có thay đổi thực tế.
