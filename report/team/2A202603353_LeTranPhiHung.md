@@ -2,45 +2,34 @@
 
 - MSSV: 2A202603353
 - Nhóm: NHOM47
-- Phần việc thực tế: vòng 2 kiểm lo3–lo4 trên máy P2 và gửi nhật ký qua PR #1; vòng 3 kiểm bốn box khác ở lo1–lo2 trên máy P1, sửa hai Car và xóa một box ma; xác nhận Save Job89 và Job90.
-- Trạng thái: ghi từ báo cáo thực tế của em và nhật ký PR #1; đã xuất lo1–lo2 sau Save và đo thay đổi; đã nhận bản xuất v2 lo3–lo4 từ máy P2, kiểm đủ hash và đo thay đổi so với nhãn gốc; chưa có QC độc lập sau sửa. Cyclist ServerID18186 còn chưa xác định vì điểm mây không rõ; các sửa mới ở vòng 3 chưa được người khác xác minh. Chưa coi là QC T6 hoàn tất; exit ticket còn chờ.
+- Trạng thái duyệt: Hùng/P3 đã đọc và xác nhận báo cáo.
+- Phần việc: vòng 2 kiểm lo3–lo4 trên máy Dương; vòng 3 kiểm lo1–lo2 trên máy P1; QC 10 box lo5, cả 10 đều OK theo `ket-qua/qc.csv`.
+- Trạng thái: đã lưu và xuất lo1–lo2 sau sửa; đã nhận bản xuất v2 lo3–lo4 và đối chiếu hash theo ghi nhận trước đó. QC ở đây là 10 box lo5, không đại diện QC T6 tối thiểu 60 box cho cả nhóm. ServerID18186 ở lo2 vẫn chưa xác định vì điểm mây không rõ. Chưa có ghi nhận kết quả T7–T8.
 
-# Phiếu cá nhân · Day 25
+## Nhật ký phần việc
 
-Điền trong lúc làm, trước khi Coach công bố đáp án ở T7: một dòng cho T1 và cho lô bạn phụ trách ở mỗi vòng T4. Sau T7, tự đối chiếu rồi viết câu cuối.
+| Phần | Kết luận và dấu hiệu | Trạng thái / việc còn lại |
+| --- | --- | --- |
+| Vòng 1 · lo5–lo6 | Repo chưa có nhật ký phần việc vòng 1 của P3. | Chưa có thông tin thực tế để điền. |
+| Vòng 2 · lo3–lo4, trên máy Dương | lo3: xóa pp_id473 và 544; sửa hướng pp_id472. lo4: xóa pp_id828; giữ pp_id949; pp_id823 sửa hướng, đổi class Car→Truck và chỉnh kích thước. | `audit_log.csv` ghi P3 là reviewer và các thao tác tương ứng; bản xuất v2 đối chiếu với nguồn, không phải Gold/QC độc lập. |
+| Vòng 3 · lo1–lo2 | lo1: sửa Car pp_id565 tại s03f21/p23, xóa pp_id171 tại s01f29/p5. lo2: chỉnh nhẹ Car ServerID18208 tại s05f28/p25; giữ nguyên Cyclist ServerID18186 tại s05f28/p3 vì điểm mây không rõ. | `fix_log.csv` xác nhận thao tác Save và số đo thay đổi. Các thay đổi pp_id393, pp_id676/753, ServerID18187/18102/18155 thuộc P2 theo nhật ký, không tính là thao tác P3. Sửa mới của P3 chưa có xác minh độc lập; 18186 để chưa xác định, không đánh OK. |
+| QC lo5 | `ket-qua/qc.csv` có 10 dòng lo5, reviewer P3; cả 10 là `OK`. | Kết quả QC cục bộ lo5; không thay thế tiêu chí QC nhóm T6 (ít nhất 60 box, ít nhất 8 mỗi lô). |
 
-| Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
-| --- | --- | --- | --- |
-| T1 · Frame đo mốc đối chiếu | | | |
-| Lô của tôi ở vòng 1 | | | |
-| Lô của tôi ở vòng 2 | Nhật ký PR #1 với 8 dòng lỗi/quan sát từ 6 lượt mở lo3–lo4 đã được gộp vào main. | Theo nhật ký PR: lo3 có box thừa và Pedestrian ngược hướng; lo4 có box thừa, một Car không thấy lỗi và box pp_id823 sai hướng/class/độ bao. | Cần xuất bản đã Save trên máy P2 và P4 xác minh. Chưa kết luận L-SIZE cả class Car từ các box này. |
-| Lô của tôi ở vòng 3 | lo1: sửa Car pp_id565 và xóa box pp_id171 trên dải cỏ. lo2: chỉnh nhẹ Car18208; Cyclist18186 chưa rõ. | s03f21/p23 (pp_id565) lệch vị trí điểm mây; s01f29/p5 (pp_id171) nằm ở cỏ chia hai làn; s05f28/p25 (18208) hơi lệch; s05f28/p3 (18186) điểm mây không rõ nên em không gán/sửa. Đã Save Job89 và Job90. | Đã xuất bản sau Save và đo các thay đổi lo1–lo2; giữ Cyclist chưa xác định, không đánh OK. Không coi xem box khác là đã xác nhận riêng sáu box P2 sửa hoặc tự xác nhận sửa mới của mình. |
-| Một cảnh báo của script mà tôi cho là nhầm | | | |
-| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
+## Nhận xét cá nhân
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+| Mục | Ghi nhận hiện có |
+| --- | --- |
+| Cảnh báo script đã kiểm và thấy nhầm | Chưa có cảnh báo nào được ghi nhận là P3 đã kiểm và xác nhận nhầm. Ghi chú script nói các cảnh báo cần kiểm không tự động được coi là false positive; không tự gán một ví dụ. |
+| Box ban đầu định giữ nhưng xem kỹ phải sửa / quyết định đã đổi | Repo không ghi nhận box nào P3 ban đầu định giữ rồi đổi sang sửa, cũng không ghi nhận quyết định nào P3 đã đổi. Ý định ban đầu chưa được ghi nên không thể kết luận là không có. |
+| T7–T8 | Chưa thực hiện. |
 
 ## Exit ticket
 
-Trả lời ba câu ở cuối báo cáo `report/team/<MSSV>_<HoTen>.md`. Báo cáo nằm trong `submit-d25` của nhóm và dùng cùng hạn nộp URL fork trên LMS.
+1. **Lỗi cả lô và lỗi một box:** lỗi cả lô là mẫu sai lặp trên nhiều box cùng lô/class; lỗi một box cần xác nhận riêng và không đủ để kết luận toàn lô. Ví dụ cảnh báo `L-SIZE` ở lo4: 135 box Car có 100% kích thước ngoài khoảng; trung vị dài/rộng/cao là 3,5398/1,4863/1,2741 m. Đây là bằng chứng sàng lọc theo lô trong `ket-qua/script_note.md`, cần phân biệt với kết luận xác nhận từng box.
+2. **Giữ hay hoàn tác phép sửa:** với pp_id565 ở s03f21/p23, `fix_log.csv` ghi tâm box đổi từ (-26,0612; 36,9883) m sang (-26,3322; 37,3057) m, độ dịch 0,4173 m. Đây là độ thay đổi giữa nhãn nguồn và bản đã Save, không phải sai số so với nhãn chuẩn. Nhật ký không ghi box độc lập nào P3 đã dùng để xác minh kết quả, nên bằng chứng hiện có chưa đủ để khẳng định giữ hay hoàn tác; cần đối chiếu độ khít với điểm mây và kiểm một box khác cùng kiểu trước khi kết luận.
+3. **Nếu sau sửa chỉ còn 7 box đủ điều kiện QC:** chọn **Hold**, ghi `qc_shortfall` trong `diagnosis.json` và giữ Hold đến lúc nộp, theo hướng dẫn T6.
 
-1. Lỗi cả lô của lô khác lỗi một box thế nào? Nêu một mã `L-*` và một số đo đủ để người khác xác minh kết luận của bạn.
-2. Sau một phép sửa, bằng chứng nào cho bạn giữ hay hoàn tác? Nêu một chỉ số trước và sau sửa, và cách xác minh trên box khác.
-3. Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?
+## Mục còn thiếu
 
-
-## Cập nhật kết quả cuối trước khóa
-
-P3 đã QC 10 box lo5, tất cả OK trên đúng mẫu seed NHOM47. Nhóm có60/60OK, tổng35 lượt T4. Các câu “chờ xuất/chưa nhận QC” phía trên là trạng thái khi ghi lượt thực hành; hiện đã nhận đủ sáu bản Save và QC. Fix log vẫn chưa xác nhận recheck độc lập từng phép sửa. Quyết định ban đầu đã duyệt: Release lo1/2/3/5, Hold lo4/6.
-
-### Exit ticket — dự thảo để thành viên đọc và duyệt
-
-1. Lỗi một box như E6 có thể là vật không tồn tại tại một vị trí; không suy thành L-* của cả class. Ví dụ L-SIZE Car lo4 còn133/133 ngoài khoảng H2, trung vị cạnh3,5398/1,4863/1,2741m so với đối chứng4,03815/1,73615/1,4958m. Nhóm chưa đủ mẫu xác nhận đúng giả thuyết2/3, nên giữHold thay vì khẳng định đã có lỗi cả lô hoặc tự co giãn.
-2. Giữ hay hoàn tác cần đối chiếu số trước/sau, phiên bản xuất, quan sát và người khác xác minh; số box giảm hoặc cờ biến mất chưa chứng minh sửa đúng. Ví dụ phần em tham gia: lo4:170→168 box sau P3/P4, pp823 Car→Truck; QC lo4 do P2 kiểm11 mẫu đềuOK. Cảnh báo Car L-SIZE vẫn còn nên giữHold, không coi class đổi là xác nhận mọi Car nhỏ đều đúng. Nếu chỉ số xấu hơn hoặc quan sát không ủng hộ, cần giữ bản trước và xem xét hoàn tác; nhóm chưa báo đã thực hiện một lần hoàn tác nào nên không tự ghi có.
-3. Nếu sau sửa chỉ còn7 box đủ điều kiện QC trong50m, xem hết7, bù mẫu lô khác nếu có để đủ60, chọnHold và ghi qc_shortfall trong diagnosis.json cùng số thực tế ở decision.md. GiữHold tới nộp theo hướng dẫn T6.
-
-### Nội dung cá nhân còn cần bổ sung
-
-- Một cảnh báo script em thực sự cho là nhầm, kèm frame/ID và bằng chứng; nếu chưa kiểm thì ghi chưa kiểm. Không lấy QC60/60 để tự gọi mọi cảnh báo là nhầm.
-- Một quyết định em đã đổi sau khi xem, hoặc xác nhận em chưa đổi; không viết tình huống giả.
-- Sau T7/T8: điều bỏ sót và vì sao giữ/đổi quyết định. Chưa nhận nội dung thực tế để điền.
+- Bổ sung kết quả xác minh độc lập trên box khác nếu P3 thực sự đã làm; nếu chưa, giữ rõ trạng thái chưa xác minh.
+- T7–T8 chưa thực hiện; không có kết luận sau công bố đáp án/phản biện để bổ sung.
