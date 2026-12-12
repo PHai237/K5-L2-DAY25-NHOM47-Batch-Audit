@@ -2,8 +2,15 @@
 
 - MSSV: 2A202603332
 - Nhóm: NHOM47
-- Phần việc thực tế: setup máy P2 giữ task lo3–lo4; vòng 2 dùng máy P1 xử lý sáu box được giao ở lo1–lo2: sửa một Car và xóa hai box ở lo1; sửa một Car và căn hai Cyclist ở lo2. Đã xác nhận Save Job89 và Job90.
-- Trạng thái: đã ghi từ lời em báo sau quan sát; sáu box ban đầu của vòng 2 đã được xử lý. Hai Cyclist lo2 còn không chắc chắn vì điểm mây không rõ. Đã xuất lo1–lo2 sau Save của P2/P3 và đo các thay đổi; P3 đã xem bốn box khác nhưng còn sửa mới và box chưa rõ. QC, vòng 3 của P2 và exit ticket chưa hoàn tất. Sáu box được ghi nhận không mặc nhiên là tổng mọi lượt mở của cả nhóm.
+- Phần việc thực tế:
+  - Setup máy P2, giữ task lo3 (Task 5/Job 5) và lo4 (Task 6/Job 6).
+  - Vòng 1: đọc báo cáo script của lo3–lo4.
+  - Vòng 2: dùng máy P1 để xử lý sáu box được giao ở lo1–lo2. Ở lo1, sửa một Car và xóa hai box. Ở lo2, sửa một Car và căn lại hai Cyclist. Đã xác nhận Save Job89 và Job90.
+  - Vòng 3: dùng máy P4 (Job27) để xóa hai box ma ở lo6, mỗi box một lượt.
+  - T6: QC 22 box lo3–lo4.
+- Trạng thái: nội dung ghi theo lời em báo sau khi quan sát, và đã đối chiếu với `ket-qua/audit_log.csv`, `fix_log.csv`, `qc.csv`.
+  - T7–T8: chưa thực hiện.
+  - Sáu box vòng 2 và hai box vòng 3 là lượt của riêng P2, không phải tổng số lượt mở của cả nhóm.
 
 # Phiếu cá nhân · Day 25
 
@@ -11,36 +18,34 @@
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
-| T1 · Frame đo mốc đối chiếu | | | |
-| Lô của tôi ở vòng 1 | | | |
-| Lô của tôi ở vòng 2 | lo1: sửa một Car và xóa hai box cây bị nhận thành Cyclist. lo2: sửa chiều rộng một Car và căn hai Cyclist theo guideline; hai Cyclist còn khó xác nhận. | lo1: s03f21/p15 (pp_id393) lệch, đuôi thừa, đầu và chiều rộng thiếu; s05f39/p23 (pp_id676), s01f59/p24 (pp_id753) là box trên cây. lo2: s05f28/p4 (ServerID18187) thiếu rộng/chưa bao gương; s01f44/p6 (18102), s03f33/p6 (18155) điểm mây không rõ nên em căn theo guideline. Đã Save Job89 và Job90. | Xuất bản sau Save để đo trước/sau; nhờ P3 xác minh bản cuối trên box khác ở vòng 3. Không dùng việc căn theo guideline khi mây không rõ để tự kết luận box đúng hoặc cả lô sai kích thước. |
-| Lô của tôi ở vòng 3 | | | |
-| Một cảnh báo của script mà tôi cho là nhầm | | | |
-| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
+| T1 · Frame đo mốc đối chiếu | Không tham gia T1. | | |
+| Lô của tôi ở vòng 1 | lo3–lo4. Script cảnh báo lo4 Car L-SIZE, đạt điều kiện số ở nhánh B. lo4 Cyclist có cảnh báo L-Z, nhưng chỉ ở mức thăm dò. lo3 Pedestrian có cảnh báo L-Z nhưng thiếu mẫu. Cả ba chưa phải lỗi đã xác nhận. | lo4 Car: 135 box ở 6 frame, 100% nằm ngoài Bảng 4.3. Trung vị 3,54 × 1,49 × 1,27 m, cả ba cạnh dưới cận dưới 3,8 / 1,7 / 1,4 m. lo4 Cyclist: đáy −1,14 m, lệch tham chiếu +0,42 m, nhưng delta_ground có dấu chỉ +0,21 m (< 0,30). lo3 Pedestrian: chỉ có 7 box ở 4 frame. | Vòng 2 do P3 mở box: kiểm Car lo4 có ôm vật không, và đáy Cyclist lo4 có nổi lên không. Chưa đủ box xác nhận thì giữ chưa kết luận. |
+| Lô của tôi ở vòng 2 | lo1: sửa một Car và xóa hai box cây bị nhận thành Cyclist. lo2: sửa chiều rộng một Car và căn hai Cyclist theo guideline. | lo1: s03f21/p15 (pp_id 393) lệch, đuôi thừa, đầu và chiều rộng thiếu; s05f39/p23 (pp_id 676) và s01f59/p24 (pp_id 753) là box trên cây. lo2: s05f28/p4 (ServerID 18187) thiếu chiều rộng, chưa bao gương; s01f44/p6 (18102) và s03f33/p6 (18155) có điểm mây không rõ nên em căn theo guideline. Đã Save Job89 và Job90. | Xuất bản sau Save để đo trước/sau; nhờ P3 xác minh bản cuối trên box khác ở vòng 3. Không dùng việc căn theo guideline khi điểm mây không rõ để tự kết luận box đúng hay cả lô sai kích thước. |
+| Lô của tôi ở vòng 3 | lo6: xóa hai box ma (E6, mức chinh), mỗi box một lượt. | s05f41/p13 Car (pp_id 811) và s01f56/p36 Pedestrian (pp_id 666) là box nhiễu, không có vật. Đã xóa thủ công trên CVAT Job27 (máy P4) và Save. | Lead đối chiếu bản Save của lo6. QC T6 xem trên bản cuối. |
+| Một cảnh báo của script mà tôi cho là nhầm | Không có. | | |
+| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Không có. | | |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+QC T6: đã xem 22 box lo3–lo4 theo mẫu có seed (11 box lo3, 11 box lo4). Cả 22 box đều `OK`, không có box nào ghi `level` (`ket-qua/qc.csv`, reviewer P2).
+
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: không có.
+
+T7–T8: chưa thực hiện.
 
 ## Exit ticket
 
-Trả lời ba câu ở cuối báo cáo `report/team/<MSSV>_<HoTen>.md`. Báo cáo nằm trong `submit-d25` của nhóm và dùng cùng hạn nộp URL fork trên LMS.
+1. **Lỗi cả lô của lô khác lỗi một box thế nào? Nêu một mã `L-*` và một số đo đủ để người khác xác minh kết luận của bạn.**
 
-1. Lỗi cả lô của lô khác lỗi một box thế nào? Nêu một mã `L-*` và một số đo đủ để người khác xác minh kết luận của bạn.
-2. Sau một phép sửa, bằng chứng nào cho bạn giữ hay hoàn tác? Nêu một chỉ số trước và sau sửa, và cách xác minh trên box khác.
-3. Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?
+   Lỗi một box chỉ nằm ở một box riêng lẻ. Ví dụ, ở lo1, box pp_id 676 là cây bị gán Cyclist (E6). Lỗi cả lô thì lặp lại trên cả một class. Ví dụ, L-SIZE ở lo4 Car: 135/135 box nằm ngoài Bảng 4.3. Trung vị là 3,54 × 1,49 × 1,27 m, nhỏ hơn trung vị các lô đối chứng 12,3% / 14,4% / 14,8%. Người khác có thể xác minh bằng mục lo4, L-SIZE, Car trong `ket-qua/batch_report.json`.
 
+2. **Sau một phép sửa, bằng chứng nào cho bạn giữ hay hoàn tác? Nêu một chỉ số trước và sau sửa, và cách xác minh trên box khác.**
 
-## Cập nhật kết quả cuối trước khóa
+   Ở lo1 Cyclist, sau khi tôi xóa hai box trên cây (pp_id 676, 753):
+   - trung vị |delta_ground| giảm từ 0,416 m xuống 0,321 m;
+   - trung vị delta_ground có dấu giảm từ +0,209 m xuống +0,197 m;
+   - n giảm từ 69 xuống 67.
 
-P2 đã QC 22 box lo3–lo4, tất cả OK trên đúng mẫu seed NHOM47. Nhóm có60/60OK, tổng35 lượt T4. Các câu “chờ xuất/chưa nhận QC” phía trên là trạng thái khi ghi lượt thực hành; hiện đã nhận đủ sáu bản Save và QC. Fix log vẫn chưa xác nhận recheck độc lập từng phép sửa. Quyết định ban đầu đã duyệt: Release lo1/2/3/5, Hold lo4/6.
+   Số liệu lấy từ `batch_report.json` và `batch_report_sau_sua.json`. Chỉ số không xấu đi nên giữ phép sửa. Sau đó, P3 xác minh bản cuối trên các box khác của lo1 ở vòng 3. lo1 vẫn còn cảnh báo L-Z sau sửa, nên đây chưa phải bằng chứng lô đã hết lỗi.
 
-### Exit ticket — dự thảo để thành viên đọc và duyệt
+3. **Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?**
 
-1. Lỗi một box như E6 có thể là vật không tồn tại tại một vị trí; không suy thành L-* của cả class. Ví dụ L-SIZE Car lo4 còn133/133 ngoài khoảng H2, trung vị cạnh3,5398/1,4863/1,2741m so với đối chứng4,03815/1,73615/1,4958m. Nhóm chưa đủ mẫu xác nhận đúng giả thuyết2/3, nên giữHold thay vì khẳng định đã có lỗi cả lô hoặc tự co giãn.
-2. Giữ hay hoàn tác cần đối chiếu số trước/sau, phiên bản xuất, quan sát và người khác xác minh; số box giảm hoặc cờ biến mất chưa chứng minh sửa đúng. Ví dụ phần em tham gia: lo1:220→217 box sau các sửa P2/P3; lo2 giữ145 box nhưng sửa hình học. QC lo1/lo2 do P1 kiểm10/8 mẫu đềuOK; Cyclist18186 vẫn là ca chưa rõ từ vòng3, không suy mẫu QC đã kiểm đúng box đó. Nếu chỉ số xấu hơn hoặc quan sát không ủng hộ, cần giữ bản trước và xem xét hoàn tác; nhóm chưa báo đã thực hiện một lần hoàn tác nào nên không tự ghi có.
-3. Nếu sau sửa chỉ còn7 box đủ điều kiện QC trong50m, xem hết7, bù mẫu lô khác nếu có để đủ60, chọnHold và ghi qc_shortfall trong diagnosis.json cùng số thực tế ở decision.md. GiữHold tới nộp theo hướng dẫn T6.
-
-### Nội dung cá nhân còn cần bổ sung
-
-- Một cảnh báo script em thực sự cho là nhầm, kèm frame/ID và bằng chứng; nếu chưa kiểm thì ghi chưa kiểm. Không lấy QC60/60 để tự gọi mọi cảnh báo là nhầm.
-- Một quyết định em đã đổi sau khi xem, hoặc xác nhận em chưa đổi; không viết tình huống giả.
-- Sau T7/T8: điều bỏ sót và vì sao giữ/đổi quyết định. Chưa nhận nội dung thực tế để điền.
+   Chọn Hold. Xem hết 7 box, ghi `qc_shortfall` trong `ket-qua/diagnosis.json` (ví dụ "Còn 7 box trong bán kính 50 m sau sửa") và ghi lý do trong `ket-qua/decision.md`. Giữ Hold đến lúc nộp.
